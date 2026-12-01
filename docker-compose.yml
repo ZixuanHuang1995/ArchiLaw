@@ -43,6 +43,8 @@ services:
       OPENAI_MODEL: ${OPENAI_MODEL:-}
       ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-}
       LLM_PROVIDER: ${LLM_PROVIDER:-}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-}
       HF_HUB_DISABLE_XET: "1"
       HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
     ports:
@@ -65,7 +67,24 @@ services:
     depends_on:
       - api
 
+  # Optional. Not started by a plain `docker compose up`.
+  # Pull a model after it is up, then point the API at it:
+  #   docker compose --profile ollama up -d ollama
+  #   docker compose --profile ollama exec ollama ollama pull qwen2.5:7b-instruct
+  #   LLM_PROVIDER=ollama OLLAMA_BASE_URL=http://host.docker.internal:11434 \
+  #     OLLAMA_MODEL=qwen2.5:7b-instruct docker compose up -d --build api
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    ports:
+      - "11434:11434"
+    environment:
+      OLLAMA_KEEP_ALIVE: ${OLLAMA_KEEP_ALIVE:-30m}
+    volumes:
+      - twbc_ollama:/root/.ollama
+
 volumes:
   twbc_pg:
   twbc_qdrant:
   hf_cache:
+  twbc_ollama:
