@@ -89,7 +89,7 @@ def eval_command(
         False, help="Also score hybrid_rerank. Downloads bge-reranker-v2-m3."
     ),
 ) -> None:
-    """Recall@5 and MRR on the 15-question benchmark."""
+    """Recall@1/@5/@10 and MRR on the 15-question benchmark."""
     _setup_logging(False)
     from twbc_rag.eval.run import evaluate, format_table
 
@@ -100,3 +100,28 @@ def eval_command(
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     typer.echo(f"wrote {out}")
+
+
+@app.command("eval-full")
+def eval_full_command(
+    mcq_sample: int = typer.Option(
+        80,
+        help="Construction MCQ sample size. Use a number >= the population to score every row.",
+    ),
+    seed: int = typer.Option(20261201, help="Sample seed."),
+    skip_retrieval: bool = typer.Option(False, help="Reuse eval/results/retrieval.json."),
+    skip_generation: bool = typer.Option(False, help="Skip the 15-question generation check."),
+    skip_mcq: bool = typer.Option(False, help="Skip the multiple-choice run."),
+) -> None:
+    """Retrieval, local-model answer check, and the construction MCQ sample."""
+    _setup_logging(False)
+    from twbc_rag.eval.full import run_full
+
+    summary = run_full(
+        mcq_sample=mcq_sample,
+        seed=seed,
+        skip_retrieval=skip_retrieval,
+        skip_generation=skip_generation,
+        skip_mcq=skip_mcq,
+    )
+    typer.echo(json.dumps(summary, ensure_ascii=False, indent=2))

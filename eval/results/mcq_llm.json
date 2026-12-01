@@ -1,0 +1,3569 @@
+{
+  "method": "local_llm",
+  "provider": "ollama",
+  "model": "qwen2.5:7b-instruct",
+  "base_url": "http://127.0.0.1:11434",
+  "rag_mode": "hybrid",
+  "rag_top_k": 4,
+  "rag_chars_per_article": 450,
+  "max_tokens": 16,
+  "seed": 20261201,
+  "n": 80,
+  "errors": 0,
+  "random_baseline": 0.25,
+  "majority_baseline": {
+    "letter": "D",
+    "n": 23,
+    "accuracy": 0.2875
+  },
+  "closed_book": {
+    "n": 80,
+    "correct": 33,
+    "accuracy": 0.4125,
+    "wilson95": [
+      0.3111,
+      0.522
+    ],
+    "unparsed": 0
+  },
+  "rag": {
+    "n": 80,
+    "correct": 40,
+    "accuracy": 0.5,
+    "wilson95": [
+      0.393,
+      0.607
+    ],
+    "unparsed": 0
+  },
+  "closed_by_coverage": [
+    {
+      "n": 30,
+      "correct": 13,
+      "accuracy": 0.4333,
+      "wilson95": [
+        0.2738,
+        0.608
+      ],
+      "unparsed": 0,
+      "name": "outside"
+    },
+    {
+      "n": 30,
+      "correct": 12,
+      "accuracy": 0.4,
+      "wilson95": [
+        0.2459,
+        0.5768
+      ],
+      "unparsed": 0,
+      "name": "unspecified"
+    },
+    {
+      "n": 19,
+      "correct": 8,
+      "accuracy": 0.4211,
+      "wilson95": [
+        0.2314,
+        0.6372
+      ],
+      "unparsed": 0,
+      "name": "in_corpus"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "mixed"
+    }
+  ],
+  "rag_by_coverage": [
+    {
+      "n": 30,
+      "correct": 12,
+      "accuracy": 0.4,
+      "wilson95": [
+        0.2459,
+        0.5768
+      ],
+      "unparsed": 0,
+      "name": "outside"
+    },
+    {
+      "n": 30,
+      "correct": 12,
+      "accuracy": 0.4,
+      "wilson95": [
+        0.2459,
+        0.5768
+      ],
+      "unparsed": 0,
+      "name": "unspecified"
+    },
+    {
+      "n": 19,
+      "correct": 16,
+      "accuracy": 0.8421,
+      "wilson95": [
+        0.6243,
+        0.9448
+      ],
+      "unparsed": 0,
+      "name": "in_corpus"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "mixed"
+    }
+  ],
+  "closed_by_subtopic": [
+    {
+      "n": 30,
+      "correct": 12,
+      "accuracy": 0.4,
+      "wilson95": [
+        0.2459,
+        0.5768
+      ],
+      "unparsed": 0,
+      "name": "未指名法規"
+    },
+    {
+      "n": 16,
+      "correct": 6,
+      "accuracy": 0.375,
+      "wilson95": [
+        0.1848,
+        0.6136
+      ],
+      "unparsed": 0,
+      "name": "建築技術規則"
+    },
+    {
+      "n": 5,
+      "correct": 3,
+      "accuracy": 0.6,
+      "wilson95": [
+        0.2307,
+        0.8824
+      ],
+      "unparsed": 0,
+      "name": "政府採購法"
+    },
+    {
+      "n": 3,
+      "correct": 2,
+      "accuracy": 0.6667,
+      "wilson95": [
+        0.2077,
+        0.9385
+      ],
+      "unparsed": 0,
+      "name": "建築法"
+    },
+    {
+      "n": 3,
+      "correct": 1,
+      "accuracy": 0.3333,
+      "wilson95": [
+        0.0615,
+        0.7923
+      ],
+      "unparsed": 0,
+      "name": "營造業法"
+    },
+    {
+      "n": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "wilson95": [
+        0.0945,
+        0.9055
+      ],
+      "unparsed": 0,
+      "name": "建築師法"
+    },
+    {
+      "n": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.6576
+      ],
+      "unparsed": 0,
+      "name": "都市更新建築容積獎勵辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "中央法規標準法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "住宅法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "分使用執照核發辦法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "國土計畫法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "國家公園法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "山坡地保育利用條例"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "建築物使用類組及變更使用辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "建築物室內裝修管理辦法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "招牌廣告及樹立廣告管理辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "政府採購法採購評選委員會組織準則"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "是建築物室內裝修管理辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "是政府採購法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "機關委託技術服務廠商評選及計費辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "跨收錄與未收錄"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "都市危險及老舊建築物加速重建條例"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "都市更新條例"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "都市計畫公共設施用地多目標使用辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "都市計畫法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "非都市土地使用管制規則"
+    }
+  ],
+  "rag_by_subtopic": [
+    {
+      "n": 30,
+      "correct": 12,
+      "accuracy": 0.4,
+      "wilson95": [
+        0.2459,
+        0.5768
+      ],
+      "unparsed": 0,
+      "name": "未指名法規"
+    },
+    {
+      "n": 16,
+      "correct": 13,
+      "accuracy": 0.8125,
+      "wilson95": [
+        0.5699,
+        0.9341
+      ],
+      "unparsed": 0,
+      "name": "建築技術規則"
+    },
+    {
+      "n": 5,
+      "correct": 2,
+      "accuracy": 0.4,
+      "wilson95": [
+        0.1176,
+        0.7693
+      ],
+      "unparsed": 0,
+      "name": "政府採購法"
+    },
+    {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.4385,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "建築法"
+    },
+    {
+      "n": 3,
+      "correct": 2,
+      "accuracy": 0.6667,
+      "wilson95": [
+        0.2077,
+        0.9385
+      ],
+      "unparsed": 0,
+      "name": "營造業法"
+    },
+    {
+      "n": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "wilson95": [
+        0.0945,
+        0.9055
+      ],
+      "unparsed": 0,
+      "name": "建築師法"
+    },
+    {
+      "n": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "wilson95": [
+        0.0945,
+        0.9055
+      ],
+      "unparsed": 0,
+      "name": "都市更新建築容積獎勵辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "中央法規標準法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "住宅法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "分使用執照核發辦法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "國土計畫法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "國家公園法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "山坡地保育利用條例"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "建築物使用類組及變更使用辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "建築物室內裝修管理辦法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "招牌廣告及樹立廣告管理辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "政府採購法採購評選委員會組織準則"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "是建築物室內裝修管理辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "是政府採購法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "機關委託技術服務廠商評選及計費辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "跨收錄與未收錄"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "都市危險及老舊建築物加速重建條例"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "都市更新條例"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "都市計畫公共設施用地多目標使用辦法"
+    },
+    {
+      "n": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson95": [
+        0.0,
+        0.7935
+      ],
+      "unparsed": 0,
+      "name": "都市計畫法"
+    },
+    {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "wilson95": [
+        0.2065,
+        1.0
+      ],
+      "unparsed": 0,
+      "name": "非都市土地使用管制規則"
+    }
+  ],
+  "timing": {
+    "closed_mean_s": 2.049,
+    "closed_median_s": 1.902,
+    "rag_mean_s": 13.965,
+    "rag_median_s": 13.587
+  },
+  "questions": [
+    {
+      "id": "2012-101_101180_801_01-q60-666",
+      "year": "2012",
+      "q_no": "60",
+      "source_papers": "101_101180_801_01",
+      "question": "「工地主任」係專有名詞，指受聘於下列何者，擔任其所承攬工程之工地事務及施工管理工作？",
+      "options": {
+        "A": "建設公司",
+        "B": "土木結構技師事務所",
+        "C": "建築師事務所",
+        "D": "營造業"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.802,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 15.347,
+      "rag_retrieved": [
+        "D0070109:15",
+        "D0070109:91-2",
+        "D0070109:65",
+        "D0070109:77-4"
+      ]
+    },
+    {
+      "id": "2012-101_101180_801_01-q74-680",
+      "year": "2012",
+      "q_no": "74",
+      "source_papers": "101_101180_801_01",
+      "question": "有關選擇性招標之敘述，下列何者正確？",
+      "options": {
+        "A": "不經公告程序，邀請二家以上廠商比價",
+        "B": "以公告方式邀請不特定廠商投標",
+        "C": "不經公告程序，預先依條件審查廠商資格，再邀請符合者投標",
+        "D": "以公告方式預先依條件審查廠商資格，再邀請符合者投標"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.008,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 21.463,
+      "rag_retrieved": [
+        "D0070116:43-1",
+        "D0120029:171",
+        "D0070115:107",
+        "D0070117:77"
+      ]
+    },
+    {
+      "id": "2013-102_102180_801_01-q19-1901",
+      "year": "2013",
+      "q_no": "19",
+      "source_papers": "102_102180_801_01",
+      "question": "建築法中所稱「建造」是指下列何者？①新建②增建③重建④修建⑤改建",
+      "options": {
+        "A": "①②③④",
+        "B": "①②③⑤",
+        "C": "①③④⑤",
+        "D": "①②④⑤"
+      },
+      "answer": "D",
+      "coverage": "in_corpus",
+      "subtopic": "建築法",
+      "statutes": [
+        "建築法"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.472,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 12.177,
+      "rag_retrieved": [
+        "D0070109:28",
+        "D0070109:9",
+        "D0070115:4-3",
+        "D0070109:99"
+      ]
+    },
+    {
+      "id": "2013-102_102180_801_01-q2-1886",
+      "year": "2013",
+      "q_no": "2",
+      "source_papers": "102_102180_801_01",
+      "question": "有關防火門性能之敘述，下列何者錯誤？",
+      "options": {
+        "A": "戶外安全梯之出入口應有具一小時以上防火時效及半小時以上阻熱性之防火門",
+        "B": "室內進入排煙室之出入口，應有具一小時以上防火時效及半小時以上阻熱性之防火門",
+        "C": "自排煙室進入樓梯間之出入口，應有具半小時以上防火時效之防火門",
+        "D": "以室外走廊連接安全梯者，戶外安全梯出入口應有具一小時以上防火時效之防火門"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.194,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 23.621,
+      "rag_retrieved": [
+        "D0070117:92",
+        "D0070115:79-2",
+        "D0070115:1",
+        "D0070115:144"
+      ]
+    },
+    {
+      "id": "2013-102_102180_801_01-q64-1946",
+      "year": "2013",
+      "q_no": "64",
+      "source_papers": "102_102180_801_01",
+      "question": "依據政府採購法之相關規定，下列敘述何者正確？",
+      "options": {
+        "A": "查核金額應大於公告金額",
+        "B": "公告金額與查核金額，不存在相對大小關係",
+        "C": "查核金額等同於公告金額",
+        "D": "查核金額應小於公告金額"
+      },
+      "answer": "A",
+      "coverage": "outside",
+      "subtopic": "政府採購法",
+      "statutes": [
+        "政府採購法"
+      ],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.771,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 16.625,
+      "rag_retrieved": [
+        "D0070109:102",
+        "D0070116:17",
+        "D0070109:73",
+        "D0070115:181"
+      ]
+    },
+    {
+      "id": "2014-103_103170_801_01-q21-2986",
+      "year": "2014",
+      "q_no": "21",
+      "source_papers": "103_103170_801_01",
+      "question": "依建築技術規則建築設計施工編第9章之規定，實施容積管制前已申請或領有建造執照，在建造執照有效期限內，依申請變更時之法令辦理變更設計，以不增加原核准總樓地板面積及地下各層樓地板面積不移到地面以上樓層者，建築物樓層高度為何？",
+      "options": {
+        "A": "地面一層樓高不超過6m，其餘各樓層之高度不超過4.2m",
+        "B": "地面一層樓高不超過4.2m，其餘各樓層之高度不超過3.6m",
+        "C": "所有樓層高度不得超過4.2m",
+        "D": "地面一層樓高不超過6m，其餘各樓層之高度不超過3.6m"
+      },
+      "answer": "B",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則建築設計施工編"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.478,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 16.596,
+      "rag_retrieved": [
+        "D0070115:166-1",
+        "D0070115:271-1",
+        "D0070115:296",
+        "D0070115:267"
+      ]
+    },
+    {
+      "id": "2014-103_103170_801_01-q45-3010",
+      "year": "2014",
+      "q_no": "45",
+      "source_papers": "103_103170_801_01",
+      "question": "工業區以外之丁種建築用地所包圍或夾雜土地，經主管機關認定適宜做低污染、附加產值高之投資事業者，得申請變更編定為丁種建築用地，惟其面積最高不得大於多少公頃？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "5"
+      },
+      "answer": "B",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.933,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 16.476,
+      "rag_retrieved": [
+        "D0070115:283",
+        "D0070115:269",
+        "D0070115:286",
+        "D0070115:282"
+      ]
+    },
+    {
+      "id": "2014-103_103170_801_01-q57-3022",
+      "year": "2014",
+      "q_no": "57",
+      "source_papers": "103_103170_801_01",
+      "question": "公共工程施工品質管理制度中「確保施工作業品質符合規範要求」是那一級的責任？",
+      "options": {
+        "A": "一",
+        "B": "二",
+        "C": "三",
+        "D": "四"
+      },
+      "answer": "A",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.18,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 10.01,
+      "rag_retrieved": [
+        "D0070116:337-1",
+        "D0070116:97",
+        "D0070116:235-2",
+        "D0070116:337-2"
+      ]
+    },
+    {
+      "id": "2014-103_103170_801_01-q58-3023",
+      "year": "2014",
+      "q_no": "58",
+      "source_papers": "103_103170_801_01",
+      "question": "有關山坡地建築設計之退縮原則，下列何者錯誤？",
+      "options": {
+        "A": "人行步道退縮",
+        "B": "自擋土牆坡腳退縮",
+        "C": "自高度1.5m以上之擋土設施退縮",
+        "D": "自地界線退縮"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.433,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 18.592,
+      "rag_retrieved": [
+        "D0070115:264",
+        "D0070115:262",
+        "D0070115:263",
+        "D0070115:1"
+      ]
+    },
+    {
+      "id": "2014-103_103170_801_01-q63-3028",
+      "year": "2014",
+      "q_no": "63",
+      "source_papers": "103_103170_801_01",
+      "question": "機關辦理採購採最低標決標時，如認為最低標廠商之總標價或部分標價偏低顯不合理，有關不合理價格之敘述，下列何者錯誤？",
+      "options": {
+        "A": "廠商之總標價低於底價80%",
+        "B": "廠商之總標價低於預算金額或預估需用金額之70%",
+        "C": "廠商之總標價經評審或評選委員會認為偏低者",
+        "D": "廠商之部分標價低於可供參考之一般價格之60%"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.28,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 19.162,
+      "rag_retrieved": [
+        "D0070109:77-4",
+        "D0070109:77-3",
+        "D0070115:262",
+        "D0120029:120"
+      ]
+    },
+    {
+      "id": "2014-103_103170_801_01-q7-2972",
+      "year": "2014",
+      "q_no": "7",
+      "source_papers": "103_103170_801_01",
+      "question": "依建築技術規則中有關高層建築物之規定，下列何者正確？",
+      "options": {
+        "A": "高層建築物應設置二座以上特別安全梯，其排煙室得共同使用",
+        "B": "高層建築物之特別安全梯，通達地面以上樓層與地面以下樓層之梯間應直通",
+        "C": "高層建築物之防災中心得設於地下二層",
+        "D": "高層建築物之防災中心應以具有二小時以上防火時效之牆壁、防火門窗等防火設備予以區劃分隔"
+      },
+      "answer": "D",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.602,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 12.308,
+      "rag_retrieved": [
+        "D0070115:248",
+        "D0070115:259",
+        "D0070114:3-4",
+        "D0120029:29"
+      ]
+    },
+    {
+      "id": "2015-104_104170_801_01-q17-3888",
+      "year": "2015",
+      "q_no": "17",
+      "source_papers": "104_104170_801_01",
+      "question": "依建築技術規則建築設計施工編第1條用語定義，觀眾席樓地板面積必須包括下列何者的面積？",
+      "options": {
+        "A": "觀眾席縱、橫通道",
+        "B": "觀眾席前之舞台",
+        "C": "觀眾席外面二側之走廊",
+        "D": "觀眾席外面後側之走廊"
+      },
+      "answer": "A",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則建築設計施工編"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.407,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 17.894,
+      "rag_retrieved": [
+        "D0070115:1",
+        "D0070115:127",
+        "D0070115:122",
+        "D0070115:285"
+      ]
+    },
+    {
+      "id": "2015-104_104170_801_01-q18-3889",
+      "year": "2015",
+      "q_no": "18",
+      "source_papers": "104_104170_801_01",
+      "question": "為確定所設計之建築物使用類組是否應為防火構造，應依下列何者之規定？",
+      "options": {
+        "A": "各類場所消防安全設備設置標準",
+        "B": "建築技術規則「建築設備編」第三章「消防設備」",
+        "C": "建築技術規則「建築構造編」",
+        "D": "建築技術規則「建築設計施工編」"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.195,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 15.059,
+      "rag_retrieved": [
+        "D0070115:69",
+        "D0070109:73",
+        "D0070115:90-1",
+        "D0070115:96-1"
+      ]
+    },
+    {
+      "id": "2015-104_104170_801_01-q36-3904",
+      "year": "2015",
+      "q_no": "36",
+      "source_papers": "104_104170_801_01",
+      "question": "地下建築物供地下使用單元使用之總樓地板面積，應按每多少m，以具有一小時以上防火時效之牆壁、防火門窗等防火設備及該處防火構造之樓地板予以區劃分隔？",
+      "options": {
+        "A": "500",
+        "B": "1,000",
+        "C": "1,500",
+        "D": "2,000"
+      },
+      "answer": "B",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.456,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 13.252,
+      "rag_retrieved": [
+        "D0070115:202",
+        "D0070115:201",
+        "D0070115:79",
+        "D0070115:83"
+      ]
+    },
+    {
+      "id": "2015-104_104170_801_01-q62-3930",
+      "year": "2015",
+      "q_no": "62",
+      "source_papers": "104_104170_801_01",
+      "question": "政府採購法規定，有關轉包之敘述，下列何者錯誤？",
+      "options": {
+        "A": "轉包指將原契約中應自行履行之部分，由其他廠商代為履行",
+        "B": "分包得將勞務採購契約之主要部分由其他廠商代為履行",
+        "C": "違反轉包規定並依規定刊登於政府採購公報者，於1年內不得參加投標或作為決標對象或分包廠商",
+        "D": "得標廠商違反轉包規定，機關得解除契約、終止契約、沒收保證金、損害賠償"
+      },
+      "answer": "B",
+      "coverage": "outside",
+      "subtopic": "政府採購法",
+      "statutes": [
+        "政府採購法"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.508,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 11.764,
+      "rag_retrieved": [
+        "D0070116:17",
+        "D0070109:102",
+        "D0070109:13",
+        "D0070109:104"
+      ]
+    },
+    {
+      "id": "2015-104_104170_801_01-q65-3933",
+      "year": "2015",
+      "q_no": "65",
+      "source_papers": "104_104170_801_01",
+      "question": "下列何者不是政府採購法所稱採購？",
+      "options": {
+        "A": "契約工之僱傭",
+        "B": "工程之定作",
+        "C": "財物之承租",
+        "D": "土地之出租"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "是政府採購法",
+      "statutes": [
+        "是政府採購法"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.055,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 8.367,
+      "rag_retrieved": [
+        "D0070116:17",
+        "D0070109:27",
+        "D0070109:13",
+        "D0070109:73"
+      ]
+    },
+    {
+      "id": "2015-104_104170_801_01-q7-3878",
+      "year": "2015",
+      "q_no": "7",
+      "source_papers": "104_104170_801_01",
+      "question": "下列何者不是建築物室內裝修管理辦法所稱室內裝修範疇項目？",
+      "options": {
+        "A": "固著於建築物構造體之天花板",
+        "B": "高度超過1m固定於地板之隔屏",
+        "C": "內部牆面，分間牆之變更",
+        "D": "兼作櫥櫃使用之隔屏"
+      },
+      "answer": "B",
+      "coverage": "outside",
+      "subtopic": "是建築物室內裝修管理辦法",
+      "statutes": [
+        "是建築物室內裝修管理辦法"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.429,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 13.615,
+      "rag_retrieved": [
+        "D0070109:77-2",
+        "D0070109:34",
+        "D0070117:138-1",
+        "D0070115:167-3"
+      ]
+    },
+    {
+      "id": "2015-104_104170_801_01-q80-3947",
+      "year": "2015",
+      "q_no": "80",
+      "source_papers": "104_104170_801_01",
+      "question": "依中央法規標準法第3條所述「各機關發布之命令，得依其性質，稱規程、規則、細則、辦法、綱要、標準或準則。」下列相關法規名稱用法何者正確？",
+      "options": {
+        "A": "屬於規定應行遵守或應行照辦之事項者稱之「辦法」，如非都市土地使用管制辦法",
+        "B": "屬於規定辦理事務之方法、時限或權責者稱之「規則」，如違章建築處理規則",
+        "C": "屬於規定法規之施行事項或就法規另行補充解釋者稱之「細則」，如區域計畫法施行細則",
+        "D": "屬於規定機關組織、處務準據者稱之「規程」，如營造業組織規程"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "中央法規標準法",
+      "statutes": [
+        "中央法規標準法"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 3.068,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 11.269,
+      "rag_retrieved": [
+        "D0070114:7",
+        "D0070114:4",
+        "D0070109:3",
+        "D0070109:97-3"
+      ]
+    },
+    {
+      "id": "2015-104_104170_801_01-q9-3880",
+      "year": "2015",
+      "q_no": "9",
+      "source_papers": "104_104170_801_01",
+      "question": "依營造業法之相關規定，下列何種營造工程依法應於工地設置工地主任？",
+      "options": {
+        "A": "建築物高度45m",
+        "B": "建築物總樓地板面積5,000m2",
+        "C": "建築物為公眾使用建築物",
+        "D": "建築物地下室開挖深度8m"
+      },
+      "answer": "A",
+      "coverage": "outside",
+      "subtopic": "營造業法",
+      "statutes": [
+        "營造業法"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.616,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 16.118,
+      "rag_retrieved": [
+        "D0070109:15",
+        "D0070109:77-3",
+        "D0070115:55",
+        "D0070109:34"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q15-4788",
+      "year": "2016",
+      "q_no": "15",
+      "source_papers": "105_105170_801_01",
+      "question": "依建築技術規則建築設計施工編第九章「容積設計」第164條之1之規定，20層樓集合住宅之挑空位置得設於何種空間之上方？",
+      "options": {
+        "A": "臥室",
+        "B": "廚房",
+        "C": "客廳",
+        "D": "住宅單位之任一處"
+      },
+      "answer": "C",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則建築設計施工編"
+      ],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.483,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 20.477,
+      "rag_retrieved": [
+        "D0070115:164-1",
+        "D0120029:49",
+        "D0120029:29",
+        "D0070115:79-2"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q32-4805",
+      "year": "2016",
+      "q_no": "32",
+      "source_papers": "105_105170_801_01",
+      "question": "依「招牌廣告及樹立廣告管理辦法」規定，樹立廣告之許可有效期限為幾年，屆期應重新申請審查許可或恢復原狀？",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "B",
+      "coverage": "outside",
+      "subtopic": "招牌廣告及樹立廣告管理辦法",
+      "statutes": [
+        "招牌廣告及樹立廣告管理辦法"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.027,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 13.978,
+      "rag_retrieved": [
+        "D0070109:97-3",
+        "D0070109:95-3",
+        "D0070117:14",
+        "D0070109:77-2"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q34-4807",
+      "year": "2016",
+      "q_no": "34",
+      "source_papers": "105_105170_801_01",
+      "question": "有關各級都市計畫委員會對主要計畫審議期限之規定，下列何者正確？",
+      "options": {
+        "A": "應於60天完成，情形特殊者，得予延長60天為限",
+        "B": "應於30天完成，情形特殊者，得予延長60天為限",
+        "C": "應於60天完成，情形特殊者，得予延長45天為限",
+        "D": "應於30天完成，情形特殊者，得予延長30天為限"
+      },
+      "answer": "A",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.448,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 16.869,
+      "rag_retrieved": [
+        "D0070115:59",
+        "D0070115:166-1",
+        "D0070109:48",
+        "D0070115:39-1"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q48-4821",
+      "year": "2016",
+      "q_no": "48",
+      "source_papers": "105_105170_801_01",
+      "question": "公寓大廈專有部分以外之其他部分及不屬專有之附屬建築物，而供共同使用者，是指下列那一部分？",
+      "options": {
+        "A": "約定共用",
+        "B": "約定專用",
+        "C": "共用",
+        "D": "專有"
+      },
+      "answer": "C",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.509,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 16.709,
+      "rag_retrieved": [
+        "D0070115:167",
+        "D0070115:293",
+        "D0070115:179",
+        "D0070115:162"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q54-4827",
+      "year": "2016",
+      "q_no": "54",
+      "source_papers": "105_105170_801_01",
+      "question": "取得工地主任執業證者，每逾多少年應再取得回訓證明，始得擔任營造業之工地主任？",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "B",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.051,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 15.054,
+      "rag_retrieved": [
+        "D0070109:77-4",
+        "D0070109:13",
+        "D0070109:15",
+        "D0070109:77-3"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q58-4831",
+      "year": "2016",
+      "q_no": "58",
+      "source_papers": "105_105170_801_01",
+      "question": "依政府採購法規定，廠商於驗收後不履行保固責任者，並依規定刊登於政府採購公報之廠商，不得於下列期間內參加投標或作為決標對象或分包廠商？",
+      "options": {
+        "A": "6個月",
+        "B": "1年",
+        "C": "2年",
+        "D": "3年"
+      },
+      "answer": "B",
+      "coverage": "outside",
+      "subtopic": "政府採購法",
+      "statutes": [
+        "政府採購法"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.58,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 11.775,
+      "rag_retrieved": [
+        "D0070109:77-4",
+        "D0070109:91-2",
+        "D0070109:77-3",
+        "D0070109:27"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q61-4833",
+      "year": "2016",
+      "q_no": "61",
+      "source_papers": "105_105170_801_01",
+      "question": "依公共工程施工品質管理制度三級品管制度，所謂二級係指下列何者？",
+      "options": {
+        "A": "設計單位",
+        "B": "工程主管機關",
+        "C": "承包商",
+        "D": "主辦工程單位"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.019,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 19.525,
+      "rag_retrieved": [
+        "D0070115:88",
+        "D0070117:80",
+        "D0070115:261",
+        "D0070115:1"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q66-4838",
+      "year": "2016",
+      "q_no": "66",
+      "source_papers": "105_105170_801_01",
+      "question": "依政府採購法採購評選委員會組織準則，下列何者不是評選委員名單產生方式？",
+      "options": {
+        "A": "由主管機關會同相關機關建立之建議名單中列出遴選名單，簽報機關首長核定",
+        "B": "可不受由主管機關會同相關機關建立之建議名單之限制，機關可自行遴選決定",
+        "C": "依個案性質由相關公會依比例推薦委員決定",
+        "D": "依委員能力及表現由機關決定是否遴聘"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "政府採購法採購評選委員會組織準則",
+      "statutes": [
+        "政府採購法採購評選委員會組織準則"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.234,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 12.673,
+      "rag_retrieved": [
+        "D0070109:103",
+        "D0070109:27",
+        "D0070109:70",
+        "D0070115:144"
+      ]
+    },
+    {
+      "id": "2016-105_105170_801_01-q69-4841",
+      "year": "2016",
+      "q_no": "69",
+      "source_papers": "105_105170_801_01",
+      "question": "依機關委託技術服務廠商評選及計費辦法附表一，下列何者應另行計費？",
+      "options": {
+        "A": "驗收之協辦",
+        "B": "申請公有建築物候選智慧建築證書或智慧建築標章",
+        "C": "重要分包廠商及設備製造商資格之審查",
+        "D": "營建剩餘土石方處理方案之建議"
+      },
+      "answer": "B",
+      "coverage": "outside",
+      "subtopic": "機關委託技術服務廠商評選及計費辦法",
+      "statutes": [
+        "機關委託技術服務廠商評選及計費辦法"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.541,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 9.806,
+      "rag_retrieved": [
+        "D0070109:77-4",
+        "D0070109:91-2",
+        "D0070116:23",
+        "D0070117:77"
+      ]
+    },
+    {
+      "id": "2017-106_106180_801_01-q14-5840",
+      "year": "2017",
+      "q_no": "14",
+      "source_papers": "106_106180_801_01",
+      "question": "有關地下建築物之防火區劃規定之敘述，下列何者錯誤？",
+      "options": {
+        "A": "地下使用單元與地下通道間，應以具有1小時以上防火時效之構造或設備區劃",
+        "B": "供地下使用單元使用之總樓地板面積在1,000平方公尺以上者，應按每1,000平方公尺，以具有1小時以上防火時效之構造或設備區劃",
+        "C": "供地下通道使用，其總樓地板面積在1,500平方公尺以上者，應按每1,500平方公尺，以具有1小時以上防火時效之構造或設備區劃",
+        "D": "給水管貫穿防火區劃時，貫穿部位與防火區劃合成之構造應具有1小時以上之防火時效"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 3.101,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 23.733,
+      "rag_retrieved": [
+        "D0070115:181",
+        "D0120029:190",
+        "D0070115:86",
+        "D0120029:121"
+      ]
+    },
+    {
+      "id": "2017-106_106180_801_01-q18-5844",
+      "year": "2017",
+      "q_no": "18",
+      "source_papers": "106_106180_801_01",
+      "question": "依建築技術規則規定，建築物設置生活雜排水回收再利用系統者，其生活雜排水再利用率至少應大於多少%？",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "40"
+      },
+      "answer": "C",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.517,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 16.365,
+      "rag_retrieved": [
+        "D0070115:316",
+        "D0070115:299",
+        "D0070115:318",
+        "D0070115:298"
+      ]
+    },
+    {
+      "id": "2017-106_106180_801_01-q36-5861",
+      "year": "2017",
+      "q_no": "36",
+      "source_papers": "106_106180_801_01",
+      "question": "設置於無障礙坡道上之雙道扶手，上下扶手高度應分別為X公分及Y公分，下列數字何者正確？",
+      "options": {
+        "A": "X=75；Y=65",
+        "B": "X=75；Y=60",
+        "C": "X=85；Y=60",
+        "D": "X=85；Y=65"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.517,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 11.963,
+      "rag_retrieved": [
+        "D0070115:36",
+        "D0070117:125-1",
+        "D0070115:33",
+        "D0070115:156"
+      ]
+    },
+    {
+      "id": "2017-106_106180_801_01-q50-5875",
+      "year": "2017",
+      "q_no": "50",
+      "source_papers": "106_106180_801_01",
+      "question": "公寓大廈應設置之公共基金，其來源之一為起造人就公寓大廈1年內之管理維護事項，按工程造價一定比例或金額提列之。此項金額應於何時繳交？",
+      "options": {
+        "A": "領得建造執照前",
+        "B": "申報工程開工前",
+        "C": "申請使用執照前",
+        "D": "建物移轉登記後"
+      },
+      "answer": "C",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.887,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 19.155,
+      "rag_retrieved": [
+        "D0070115:162",
+        "D0070109:56",
+        "D0070115:167",
+        "D0070109:77-4"
+      ]
+    },
+    {
+      "id": "2017-106_106180_801_01-q52-5877",
+      "year": "2017",
+      "q_no": "52",
+      "source_papers": "106_106180_801_01",
+      "question": "有關區分所有權人會議之規定，下列何者錯誤？",
+      "options": {
+        "A": "區分所有權人會議由全體區分所有權人組成",
+        "B": "經區分所有權人五分之一以上及其區分所有權比例合計五分之一以上，以書面載明召集之目的及理由請求召集者，應召開臨時會議",
+        "C": "區分所有權人會議每年至少應召開定期會議一次",
+        "D": "發生重大事故有及時處理之必要者，經全體住戶請求，應召開臨時會議"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.579,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 20.998,
+      "rag_retrieved": [
+        "D0070109:45",
+        "D0070117:104",
+        "D0070115:124",
+        "D0070117:105"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q10-6815",
+      "year": "2018",
+      "q_no": "10",
+      "source_papers": "107_107180_801_01",
+      "question": "依政府採購法及相關規定，有關選擇性招標之敘述，下列何者錯誤？",
+      "options": {
+        "A": "選擇性招標得預先辦理資格審查，建立合格廠商名單",
+        "B": "投標文件審查，須費時長久始能完成者得採選擇性招標",
+        "C": "為特定個案辦理選擇性招標，應於辦理廠商資格審查後，邀請所有符合資格之廠商投標",
+        "D": "經常性採購，應建立6家以上之合格廠商名單，有效期逾3年者，應逐年公告辦理資格審查"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "政府採購法",
+      "statutes": [
+        "政府採購法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.322,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 15.422,
+      "rag_retrieved": [
+        "D0070109:102",
+        "D0070109:73",
+        "D0070115:4-1",
+        "D0070117:77"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q16-6821",
+      "year": "2018",
+      "q_no": "16",
+      "source_papers": "107_107180_801_01",
+      "question": "綜合營造業應結合依法具有下列何項資格者，始得以統包方式承攬？",
+      "options": {
+        "A": "監造、維護資格者",
+        "B": "營運管理、監造資格者",
+        "C": "規劃、設計資格者",
+        "D": "施工、監造資格者"
+      },
+      "answer": "C",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.489,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 8.86,
+      "rag_retrieved": [
+        "D0070109:15",
+        "D0070109:13",
+        "D0070109:34",
+        "D0070109:14"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q18-6823",
+      "year": "2018",
+      "q_no": "18",
+      "source_papers": "107_107180_801_01",
+      "question": "依營造業法規定，下列何者應於工地現場依其專長技能及作業規範進行施工操作或品質控管？",
+      "options": {
+        "A": "工地主任",
+        "B": "專任工程人員",
+        "C": "技術士",
+        "D": "監造人"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "營造業法",
+      "statutes": [
+        "營造業法"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.519,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 7.174,
+      "rag_retrieved": [
+        "D0070109:65",
+        "D0070116:238",
+        "D0070116:524",
+        "D0070116:337-1"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q2-6807",
+      "year": "2018",
+      "q_no": "2",
+      "source_papers": "107_107180_801_01",
+      "question": "航空站之無障礙設施樓梯，扶手與欄杆規定，下列何者錯誤？",
+      "options": {
+        "A": "單道扶手高度為75-85公分",
+        "B": "雙道扶手高度為65公分及85公分",
+        "C": "扶手兩端不得水平延伸",
+        "D": "扶手端部需防勾撞處理"
+      },
+      "answer": "C",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.535,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 11.734,
+      "rag_retrieved": [
+        "D0070115:36",
+        "D0070115:33",
+        "D0070115:167-2",
+        "D0070115:289"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q27-6832",
+      "year": "2018",
+      "q_no": "27",
+      "source_papers": "107_107180_801_01",
+      "question": "國土計畫法中，有關原住民族參與國土規劃與管制之規定，下列敘述何者錯誤？",
+      "options": {
+        "A": "國土規劃涉及原住民族之土地，應尊重及保存其傳統文化、領域及智慧，並建立互利共榮機制",
+        "B": "全國國土計畫中特定區域之內容，如涉及原住民族土地及海域者，應依原住民族基本法第21條規定辦理，並由中央主管機關會同中央原住民族主管機關擬訂",
+        "C": "依國土計畫法所授權訂定規範國土功能分區及其分類之使用地類別編定、變更，涉及原住民族土地及海域之使用管制者，應依原住民族基本法第21條規定辦理，並由地方主管機關會同地方原住民族主管機關訂定",
+        "D": "國土復育促進地區之劃定，應以保育和禁止開發行為及設施之設置為原則；如涉及原住民族土地，劃定機關應邀請原住民族部落參與計畫之擬定、執行與管理"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "國土計畫法",
+      "statutes": [
+        "國土計畫法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 4.06,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 17.922,
+      "rag_retrieved": [
+        "D0070115:142",
+        "D0070115:296",
+        "D0070109:104",
+        "D0070115:262"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q41-6846",
+      "year": "2018",
+      "q_no": "41",
+      "source_papers": "107_107180_801_01",
+      "question": "建築物高度超過多少層樓以上部分之最大一層樓地板面積，在1500平方公尺以下者，至少應設置一座緊急用昇降機？",
+      "options": {
+        "A": "10樓",
+        "B": "11樓",
+        "C": "12樓",
+        "D": "13樓"
+      },
+      "answer": "A",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.499,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 19.85,
+      "rag_retrieved": [
+        "D0070115:55",
+        "D0120029:15",
+        "D0070115:106",
+        "D0120029:19"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q50-6855",
+      "year": "2018",
+      "q_no": "50",
+      "source_papers": "107_107180_801_01",
+      "question": "建築技術規則有關地下通道之設置規定，下列何者錯誤？",
+      "options": {
+        "A": "地下通道之寬度不得小於6公尺，並不得設置有礙避難通行之設施",
+        "B": "地下通道之地板面高度不等時應以坡道連接之，不得設置台階，其坡度應小於1比12，坡道表面並應作止滑處理",
+        "C": "地下通道及地下廣場之天花板淨高不得小於3公尺，但至天花板下之防煙壁、廣告物等類似突出部份之下端，得減為2.5公尺以上",
+        "D": "地下通道末端不與其他地下通道相連者，應設置出入口通達地面道路，其出入口末端設有2處以上出入口時，其寬度以較寬者計算"
+      },
+      "answer": "D",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 3.141,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 19.369,
+      "rag_retrieved": [
+        "D0070115:184",
+        "D0070115:185",
+        "D0070115:179",
+        "D0070115:181"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q58-6861",
+      "year": "2018",
+      "q_no": "58",
+      "source_papers": "107_107180_801_01",
+      "question": "依建築師法之規定，下列不得充任建築師的原因消滅後，仍不得依建築師法之規定，請領建築師證書？",
+      "options": {
+        "A": "受監護或輔助宣告，尚未撤銷",
+        "B": "罹患精神疾病或身心狀況違常，經中央主管機關委請2位以上相關專科醫師諮詢，並經中央主管機關認定不能執行業務",
+        "C": "受破產宣告，尚未復權",
+        "D": "受廢止開業證書之懲戒處分"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "建築師法",
+      "statutes": [
+        "建築師法"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.662,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 9.787,
+      "rag_retrieved": [
+        "D0070109:13",
+        "D0070109:34",
+        "D0070115:105",
+        "D0120029:29"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q60-6863",
+      "year": "2018",
+      "q_no": "60",
+      "source_papers": "107_107180_801_01",
+      "question": "起造人自領得建造執照或雜項執照之日起，應於一定期限內開工，起造人因故不能於前項期限內開工時，應敘明原因，申請展期，但展期不得超過3個月，逾期執照失其效力。因此自領得執照至執照失其效力最長時間為幾個月？",
+      "options": {
+        "A": "15",
+        "B": "12",
+        "C": "9",
+        "D": "6"
+      },
+      "answer": "C",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.947,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 9.063,
+      "rag_retrieved": [
+        "D0070109:54",
+        "D0070109:53",
+        "D0070109:33",
+        "D0070109:41"
+      ]
+    },
+    {
+      "id": "2018-107_107180_801_01-q64-6867",
+      "year": "2018",
+      "q_no": "64",
+      "source_papers": "107_107180_801_01",
+      "question": "建築物依建築法得「勒令停工」之情況，不包含下列何者？",
+      "options": {
+        "A": "妨礙都市計畫或區域計畫者",
+        "B": "主要構造與核定工程圖樣及說明書不符者",
+        "C": "未依規定聘用一定比例之本國勞工者",
+        "D": "逾建築期限未申請展期者"
+      },
+      "answer": "C",
+      "coverage": "in_corpus",
+      "subtopic": "建築法",
+      "statutes": [
+        "建築法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.542,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 9.638,
+      "rag_retrieved": [
+        "D0070109:87",
+        "D0070109:93",
+        "D0070109:86",
+        "D0070109:89"
+      ]
+    },
+    {
+      "id": "2019-108_108180_801_01-q14-8022",
+      "year": "2019",
+      "q_no": "14",
+      "source_papers": "108_108180_801_01",
+      "question": "依建築物部分使用執照核發辦法規定，建築工程部分完竣後可供獨立使用者，得核發部分使用執照，下列敘述何者錯誤？",
+      "options": {
+        "A": "2幢以上建築物，其中任一幢業經全部施工完竣",
+        "B": "連棟式建築物，其中任一棟業經施工完竣",
+        "C": "高度超過10層樓以上，其中任一樓層至基地地面間各層業經施工完竣",
+        "D": "建築面積超過8000平方公尺以上之建築物，其中任一樓層至基地地面間各層業經施工完竣"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "分使用執照核發辦法",
+      "statutes": [
+        "分使用執照核發辦法"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.546,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 9.569,
+      "rag_retrieved": [
+        "D0070109:70-1",
+        "D0070109:96",
+        "D0070109:70",
+        "D0070109:28"
+      ]
+    },
+    {
+      "id": "2019-108_108180_801_01-q46-8053",
+      "year": "2019",
+      "q_no": "46",
+      "source_papers": "108_108180_801_01",
+      "question": "都市計畫應依據現在及既往情況，並預計多少年內之發展情形訂定之？",
+      "options": {
+        "A": "30",
+        "B": "25",
+        "C": "20",
+        "D": "15"
+      },
+      "answer": "B",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.027,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 9.245,
+      "rag_retrieved": [
+        "D0070109:73",
+        "D0070109:3",
+        "D0070109:59",
+        "D0070115:25"
+      ]
+    },
+    {
+      "id": "2019-108_108180_801_01-q6-8014",
+      "year": "2019",
+      "q_no": "6",
+      "source_papers": "108_108180_801_01",
+      "question": "依建築物使用類組及變更使用辦法規定，建築物申請變更使用經直轄市、縣（市）主管建築機關審查合格後須施工者，其核定施工期限，不含展期最長不得超過幾年？",
+      "options": {
+        "A": "0.5年",
+        "B": "1年",
+        "C": "1.5年",
+        "D": "2年"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "建築物使用類組及變更使用辦法",
+      "statutes": [
+        "建築物使用類組及變更使用辦法"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.49,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 10.925,
+      "rag_retrieved": [
+        "D0070109:53",
+        "D0070109:75",
+        "D0070109:54",
+        "D0070109:87"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q12-9327",
+      "year": "2020",
+      "q_no": "12",
+      "source_papers": "109_109180_801_01",
+      "question": "無障礙坡道之坡度，當高低差為30公分時，坡度至多不得大於下列何者？",
+      "options": {
+        "A": "1/12",
+        "B": "1/10",
+        "C": "1/8",
+        "D": "1/6"
+      },
+      "answer": "A",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.661,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 15.752,
+      "rag_retrieved": [
+        "D0070115:39",
+        "D0070115:266",
+        "D0070115:262",
+        "D0070115:261"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q23-9338",
+      "year": "2020",
+      "q_no": "23",
+      "source_papers": "109_109180_801_01",
+      "question": "下列那一項規模之招牌廣告免申請雜項執照？",
+      "options": {
+        "A": "正面式招牌廣告縱長未超過3公尺者",
+        "B": "側懸式招牌廣告縱長未超過6公尺者",
+        "C": "設置於地面之樹立廣告高度未超過9公尺者",
+        "D": "設置於屋頂之樹立廣告高度未超過6公尺者"
+      },
+      "answer": "B",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.87,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 7.18,
+      "rag_retrieved": [
+        "D0070109:97-3",
+        "D0070109:28",
+        "D0070109:29",
+        "D0070109:71"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q28-9343",
+      "year": "2020",
+      "q_no": "28",
+      "source_papers": "109_109180_801_01",
+      "question": "依建築法、都市計畫法及區域計畫法的規定，有關依建築法實施建築管理之敘述，下列何者錯誤？",
+      "options": {
+        "A": "都市計畫範圍內土地實施建築管理之法定起始日，依都市計畫法第40條規定，係為當地都市計畫發布實施之日期",
+        "B": "區域計畫範圍內土地實施建築管理之法定起始日，依實施區域計畫地區建築管理辦法第2條規定，係為當地區域計畫發布實施之日期",
+        "C": "不論位於實施都市計畫地區、實施區域計畫地區或經內政部指定地區，要於實施建築管理之法定起始日前已建造完成者，即為建築法所稱之合法建築物",
+        "D": "不論是否位於實施都市計畫地區、實施區域計畫地區或經內政部指定地區，屬供公眾使用建築物或公有建築物者，均應實施建築管理"
+      },
+      "answer": "B",
+      "coverage": "mixed",
+      "subtopic": "跨收錄與未收錄",
+      "statutes": [
+        "建築法",
+        "都市計畫法",
+        "區域計畫法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 3.763,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 11.614,
+      "rag_retrieved": [
+        "D0070109:3",
+        "D0070109:59",
+        "D0070115:59",
+        "D0070109:99-1"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q46-9360",
+      "year": "2020",
+      "q_no": "46",
+      "source_papers": "109_109180_801_01",
+      "question": "依建築技術規則施工安全措施之規定，挖土深度在多少公尺以上者，除地質良好無安全之慮者外，應設置適當之擋土設備？",
+      "options": {
+        "A": "1.2",
+        "B": "1.5",
+        "C": "1.8",
+        "D": "2.0"
+      },
+      "answer": "B",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.917,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 12.526,
+      "rag_retrieved": [
+        "D0070115:154",
+        "D0070115:262",
+        "D0070109:69",
+        "D0070115:150"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q47-9361",
+      "year": "2020",
+      "q_no": "47",
+      "source_papers": "109_109180_801_01",
+      "question": "依建築技術規則有關都市計畫地區設置雨水貯集滯洪設施之規定，下列何者錯誤？",
+      "options": {
+        "A": "建築基地面積在1000平方公尺以上者才須檢討設置",
+        "B": "基地內無其他合法建築物之新建建築物，雨水貯集滯洪設施之容量，不得低於申請基地面積乘以0.045（立方公尺/平方公尺）",
+        "C": "雨水貯集滯洪設施得與建築基地保水或建築物雨水貯留系統合併設計",
+        "D": "雨水貯集滯洪設施得設置於法定空地、建築物地面層或筏基內"
+      },
+      "answer": "A",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 3.251,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 18.929,
+      "rag_retrieved": [
+        "D0070115:4-3",
+        "D0070115:5",
+        "D0070115:59",
+        "D0070115:162"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q48-9362",
+      "year": "2020",
+      "q_no": "48",
+      "source_papers": "109_109180_801_01",
+      "question": "依建築技術規則工廠類建築物之規定，如需設置裝卸位者，其寬度、長度各不得小於多少公尺？",
+      "options": {
+        "A": "3、10",
+        "B": "4、13",
+        "C": "5、16",
+        "D": "6、19"
+      },
+      "answer": "B",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.538,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 15.231,
+      "rag_retrieved": [
+        "D0070115:278",
+        "D0070115:109",
+        "D0070115:60",
+        "D0070115:45"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q57-9371",
+      "year": "2020",
+      "q_no": "57",
+      "source_papers": "109_109180_801_01",
+      "question": "依都市計畫公共設施用地多目標使用辦法規定，下列何者錯誤？",
+      "options": {
+        "A": "公共設施用地作多目標使用時，不得影響原規劃設置公共設施之機能，並注意維護景觀、環境安寧、公共安全、衛生及交通順暢",
+        "B": "公共設施用地申請作多目標使用，如為新建案件者，其興建後之排水逕流量不得超出興建前之排水逕流量",
+        "C": "公共設施用地不得同時作立體及平面多目標使用",
+        "D": "相鄰公共設施用地以多目標方式開發者，得合併規劃興建"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "都市計畫公共設施用地多目標使用辦法",
+      "statutes": [
+        "都市計畫公共設施用地多目標使用辦法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.128,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 11.511,
+      "rag_retrieved": [
+        "D0070115:271-1",
+        "D0070115:180",
+        "D0070115:59",
+        "D0070109:3"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q60-9374",
+      "year": "2020",
+      "q_no": "60",
+      "source_papers": "109_109180_801_01",
+      "question": "依都市更新條例規定，下列敘述何者正確？",
+      "options": {
+        "A": "依權利變換計畫申請建築執照，不得以實施者名義為之",
+        "B": "依權利變換計畫申請建築執照，應檢附土地、建物及他項權利證明文件",
+        "C": "權利變換範圍內土地改良物未拆除或遷移完竣前，不得辦理更新後土地及建築物銷售",
+        "D": "權利變換後，原土地所有權人應分配之土地及建築物，自分配結果確定之日起，視為新取得"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "都市更新條例",
+      "statutes": [
+        "都市更新條例"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.233,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 11.168,
+      "rag_retrieved": [
+        "D0070115:59",
+        "D0070109:73",
+        "D0070115:269",
+        "D0070114:3-2"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q66-9380",
+      "year": "2020",
+      "q_no": "66",
+      "source_papers": "109_109180_801_01",
+      "question": "關於山坡地保育利用條例，下列何者正確？",
+      "options": {
+        "A": "山坡地供農業使用者，應由縣（市）主管機關辦理土地可利用限度分類查定作業",
+        "B": "在山坡地經營或使用宜農、牧地，無須實施水土保持之處理與維護",
+        "C": "在山坡地開發或經營森林遊樂區、遊憩用地，無須實施水土保持之處理與維護",
+        "D": "山坡地保育利用條例所稱山坡地，不包括試驗用林地"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "山坡地保育利用條例",
+      "statutes": [
+        "山坡地保育利用條例"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.17,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 12.058,
+      "rag_retrieved": [
+        "D0070115:260",
+        "D0070115:262",
+        "D0070109:97-1",
+        "D0070115:264"
+      ]
+    },
+    {
+      "id": "2020-109_109180_801_01-q7-9323",
+      "year": "2020",
+      "q_no": "7",
+      "source_papers": "109_109180_801_01",
+      "question": "依建築技術規則建築設計施工編之規定，為便利行動不便者進出及使用建築物，新建或增建建築物，應依規定設置無障礙設施。下列敘述何者錯誤？",
+      "options": {
+        "A": "獨棟或連棟建築物，該棟自地面層至最上層非屬同一住宅單位且第二層以上非供住宅使用者，不在此限",
+        "B": "供住宅使用之公寓大廈專有部分者，不在此限",
+        "C": "供住宅使用之公寓大廈約定專用部分者，不在此限",
+        "D": "除公共建築物外，建築基地面積未達150平方公尺或每棟每層樓地板面積均未達100平方公尺者，不在此限"
+      },
+      "answer": "A",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則建築設計施工編"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 3.113,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 11.705,
+      "rag_retrieved": [
+        "D0070115:167",
+        "D0070115:297",
+        "D0070115:62",
+        "D0070115:167-3"
+      ]
+    },
+    {
+      "id": "2021-110_110180_801_01-q4-10626",
+      "year": "2021",
+      "q_no": "4",
+      "source_papers": "110_110180_801_01",
+      "question": "建築法所稱建築執照分為四種，如單獨申請圍牆之興建，須申請下列那一種執照？",
+      "options": {
+        "A": "建造執照",
+        "B": "雜項執照",
+        "C": "增建執照",
+        "D": "修建執照"
+      },
+      "answer": "B",
+      "coverage": "in_corpus",
+      "subtopic": "建築法",
+      "statutes": [
+        "建築法"
+      ],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.689,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 6.689,
+      "rag_retrieved": [
+        "D0070109:28",
+        "D0070109:29",
+        "D0070109:71",
+        "D0070109:30"
+      ]
+    },
+    {
+      "id": "2021-110_110180_801_01-q53-10675",
+      "year": "2021",
+      "q_no": "53",
+      "source_papers": "110_110180_801_01",
+      "question": "依非都市土地使用管制規則規定，已依開發許可變更為丙種建築用地之土地，下列對於其使用管制及建築開發的敘述，何者正確？",
+      "options": {
+        "A": "可以直接作為市場用地使用",
+        "B": "可以直接變更原開發計畫核准之主要公共設施、公用設備或必要性服務設施",
+        "C": "違反原核定之土地使用計畫，經該管主管機關提出要求處分並經限期改善而未改善時，直轄市或縣（市）政府應報經區域計畫擬定機關廢止原開發許可",
+        "D": "由當地鄉（鎮、市、區）公所負責管制其使用並應隨時檢查是否有違反土地使用管制之規定"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "非都市土地使用管制規則",
+      "statutes": [
+        "非都市土地使用管制規則"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.479,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 13.854,
+      "rag_retrieved": [
+        "D0070115:269",
+        "D0070115:180",
+        "D0070109:45",
+        "D0070115:162"
+      ]
+    },
+    {
+      "id": "2021-110_110180_801_01-q76-10698",
+      "year": "2021",
+      "q_no": "76",
+      "source_papers": "110_110180_801_01",
+      "question": "依住宅法及住宅性能評估實施辦法規定，下列敘述何者錯誤？",
+      "options": {
+        "A": "住宅性能評估分新建住宅性能評估及既有住宅性能評估2類",
+        "B": "新建與既有住宅性能類別之評估等級分為第1級至第4級，共4個等級",
+        "C": "新建住宅性能評估由起造人申請",
+        "D": "既有住宅性能評估可由既有住宅之承租人向評估機構申請"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "住宅法",
+      "statutes": [
+        "住宅法",
+        "住宅性能評估實施辦法"
+      ],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.105,
+      "rag_prediction": "D",
+      "rag_raw": "D",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 16.619,
+      "rag_retrieved": [
+        "D0070115:297",
+        "D0070115:296",
+        "D0070115:55",
+        "D0070117:77"
+      ]
+    },
+    {
+      "id": "2022-111_111180_801_01-q36-11912",
+      "year": "2022",
+      "q_no": "36",
+      "source_papers": "111_111180_801_01",
+      "question": "依建築技術規則無障礙建築物專章之規定，建築物用途為集合住宅，設置停車空間總數共800輛，且全為法定車位，其需設置之無障礙停車位數至少不得少於幾輛？",
+      "options": {
+        "A": "8輛",
+        "B": "9輛",
+        "C": "10輛",
+        "D": "25輛"
+      },
+      "answer": "B",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.438,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 18.099,
+      "rag_retrieved": [
+        "D0070115:167-6",
+        "D0070115:59-1",
+        "D0070115:60",
+        "D0070115:162"
+      ]
+    },
+    {
+      "id": "2022-111_111180_801_01-q40-11916",
+      "year": "2022",
+      "q_no": "40",
+      "source_papers": "111_111180_801_01",
+      "question": "依建築技術規則規定，某建築物總樓地板面積合計3,000平方公尺，該建築物以基地內通路為進出道路。該建築物之基地內通路寬度至少應為幾公尺？",
+      "options": {
+        "A": "5公尺",
+        "B": "6公尺",
+        "C": "7公尺",
+        "D": "8公尺"
+      },
+      "answer": "B",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.802,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 17.0,
+      "rag_retrieved": [
+        "D0070115:163",
+        "D0070115:2",
+        "D0070115:121",
+        "D0070115:90"
+      ]
+    },
+    {
+      "id": "2022-111_111180_801_01-q46-11922",
+      "year": "2022",
+      "q_no": "46",
+      "source_papers": "111_111180_801_01",
+      "question": "依都市計畫法規定，未發布細部計畫地區，應限制其建築使用及變更地形。但主要計畫發布至少已逾幾年以上，而能確定建築線或主要公共設施已照主要計畫興建完成者，得依有關建築法令之規定，由主管建築機關指定建築線，核發建築執照？",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "B",
+      "coverage": "outside",
+      "subtopic": "都市計畫法",
+      "statutes": [
+        "都市計畫法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.86,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 6.371,
+      "rag_retrieved": [
+        "D0070109:59",
+        "D0070114:2",
+        "D0070109:35",
+        "D0070109:24"
+      ]
+    },
+    {
+      "id": "2022-111_111180_801_01-q51-11927",
+      "year": "2022",
+      "q_no": "51",
+      "source_papers": "111_111180_801_01",
+      "question": "依都市更新建築容積獎勵辦法規定，實施容積管制前已興建完成之合法建築物，其原建築容積高於基準容積者，下列敘述何者正確？",
+      "options": {
+        "A": "得依原建築容積10%給予獎勵容積",
+        "B": "得依原建築基地基準容積30%給予獎勵容積",
+        "C": "得依原建築容積建築，或依原建築基地基準容積10%給予獎勵容積",
+        "D": "得依原建築容積10%，或依原建築基地基準容積30%給予獎勵容積"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "都市更新建築容積獎勵辦法",
+      "statutes": [
+        "都市更新建築容積獎勵辦法"
+      ],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.268,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 13.559,
+      "rag_retrieved": [
+        "D0070115:162",
+        "D0070115:296",
+        "D0070115:166-1",
+        "D0070115:59"
+      ]
+    },
+    {
+      "id": "2022-111_111180_801_01-q72-11947",
+      "year": "2022",
+      "q_no": "72",
+      "source_papers": "111_111180_801_01",
+      "question": "依建築物無障礙設施設計規範有關無障礙樓梯之規定，下列敘述何者錯誤？",
+      "options": {
+        "A": "得設置梯級間無垂直板之露空式樓梯",
+        "B": "樓梯底版距其直下方地板面淨高未達190公分部分應設防護設施",
+        "C": "樓梯梯級鼻端至樓梯間過梁之垂直淨高不得小於190公分",
+        "D": "樓梯上所有梯級之級高及級深應統一，級高（R）應為16公分以下，級深（T）應為26公分以上，且55公分≦2R+T≦65公分"
+      },
+      "answer": "A",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.599,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 10.468,
+      "rag_retrieved": [
+        "D0070115:167-2",
+        "D0070115:167-3",
+        "D0070115:167-1",
+        "D0070115:167-7"
+      ]
+    },
+    {
+      "id": "2023-112_112190_801_01-q16-13197",
+      "year": "2023",
+      "q_no": "16",
+      "source_papers": "112_112190_801_01",
+      "question": "室內裝修施工中變更設計，遇有下列何種情形得依「建築物室內裝修管理辦法」第31條規定修改竣工圖說，一次報驗？",
+      "options": {
+        "A": "增設室內樓梯",
+        "B": "變更防火區劃",
+        "C": "調整避難層出入口及走廊之寬度",
+        "D": "提升天花板耐燃等級"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "建築物室內裝修管理辦法",
+      "statutes": [
+        "建築物室內裝修管理辦法"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.851,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 8.659,
+      "rag_retrieved": [
+        "D0070109:39",
+        "D0070109:60",
+        "D0070115:321",
+        "D0070116:334-1"
+      ]
+    },
+    {
+      "id": "2023-112_112190_801_01-q50-13230",
+      "year": "2023",
+      "q_no": "50",
+      "source_papers": "112_112190_801_01",
+      "question": "依都市更新建築容積獎勵辦法規定，下列敘述何者正確？",
+      "options": {
+        "A": "實施容積管制前已興建完成之合法建築物，其原建築容積高於基準容積者，得依原建築容積建築，或依原建築基地基準容積15%給予獎勵容積",
+        "B": "都市更新事業計畫範圍內之建築物，經建築主管機關依建築法規、災害防救法規通知限期拆除、逕予強制拆除，或評估有危險之虞應限期補強或拆除者，給予基準容積15%獎勵容積",
+        "C": "都市更新事業計畫範圍內之建築物，經結構安全性能評估結果未達最低等級者，給予基準容積10%獎勵容積",
+        "D": "都市更新事業計畫範圍內之古蹟、歷史建築、紀念建築及聚落建築群，辦理整體性保存、修復、再利用及管理維護者，除不計入容積外，並得依該建築物實際面積之1.5倍，給予獎勵容積"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "都市更新建築容積獎勵辦法",
+      "statutes": [
+        "都市更新建築容積獎勵辦法"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 4.054,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 10.618,
+      "rag_retrieved": [
+        "D0070115:162",
+        "D0070115:59",
+        "D0070115:291",
+        "D0070115:292"
+      ]
+    },
+    {
+      "id": "2023-112_112190_801_01-q56-13236",
+      "year": "2023",
+      "q_no": "56",
+      "source_papers": "112_112190_801_01",
+      "question": "依國家公園法規定，在史蹟保存區、特別景觀區或生態保護區內，下列何者得經國家公園管理處許可辦理，其餘均應予禁止？",
+      "options": {
+        "A": "水面水道之填塞改道或擴展",
+        "B": "土地開墾或變更使用",
+        "C": "垂釣魚類或放牧牲畜",
+        "D": "纜車等機械化運輸設備之興建"
+      },
+      "answer": "D",
+      "coverage": "outside",
+      "subtopic": "國家公園法",
+      "statutes": [
+        "國家公園法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.377,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 8.833,
+      "rag_retrieved": [
+        "D0070109:102",
+        "D0070115:178",
+        "D0070115:121",
+        "D0070109:97-1"
+      ]
+    },
+    {
+      "id": "2023-112_112190_801_01-q72-13252",
+      "year": "2023",
+      "q_no": "72",
+      "source_papers": "112_112190_801_01",
+      "question": "依政府採購法規定，機關辦理工程採購之付款及審核程序，除契約另有約定外，下列敘述何者錯誤？",
+      "options": {
+        "A": "定期估驗或分階段付款者，機關應於廠商提出估驗或階段完成之證明文件後，15日內完成審核程序",
+        "B": "機關完成審核程序，接到廠商提出之請款單據後，應於15日內付款",
+        "C": "審核程序之日數，係指日曆天，包含例假日及國定假日",
+        "D": "機關辦理審核程序，如發現廠商有文件不符、不足或有疑義，應一次通知澄清或補正，不得分次辦理"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "政府採購法",
+      "statutes": [
+        "政府採購法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.531,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 15.211,
+      "rag_retrieved": [
+        "D0070116:17",
+        "D0070109:77-4",
+        "D0070115:86",
+        "D0070109:13"
+      ]
+    },
+    {
+      "id": "2023-112_112190_801_01-q76-13256",
+      "year": "2023",
+      "q_no": "76",
+      "source_papers": "112_112190_801_01",
+      "question": "無障礙輪椅觀眾席位，席位地面有高差且無適當阻隔者，其防護設施高度規定，下列何者正確？",
+      "options": {
+        "A": "120公分",
+        "B": "110公分",
+        "C": "90公分",
+        "D": "75公分"
+      },
+      "answer": "D",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.856,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 19.085,
+      "rag_retrieved": [
+        "D0070115:167-5",
+        "D0070115:124",
+        "D0070115:124-1",
+        "D0070115:127"
+      ]
+    },
+    {
+      "id": "2023-112_112190_801_01-q79-13259",
+      "year": "2023",
+      "q_no": "79",
+      "source_papers": "112_112190_801_01",
+      "question": "依建築物無障礙設施設計規範之無障礙停車空間，下列敘述何者正確？",
+      "options": {
+        "A": "單一停車位之汽車停車位長度不得小於600公分、寬度不得小於350公分",
+        "B": "單一停車位之汽車停車位寬度，包括寬135公分之下車區",
+        "C": "相鄰停車位得共用下車區，長度不得小於600公分、寬度不得小於500公分",
+        "D": "相鄰停車位得共用下車區寬度，包括寬135公分之下車區"
+      },
+      "answer": "A",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.215,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 11.39,
+      "rag_retrieved": [
+        "D0070115:167-1",
+        "D0070115:167-3",
+        "D0070115:167",
+        "D0070115:167-7"
+      ]
+    },
+    {
+      "id": "2024-113_113190_801_01-q21-14456",
+      "year": "2024",
+      "q_no": "21",
+      "source_papers": "113_113190_801_01",
+      "question": "依建築師法規定，直轄市、縣（市）主管機關對於建築師得予獎勵之事項，不包含下列何者？",
+      "options": {
+        "A": "對建築法規、區域計畫或都市計畫襄助研究及建議，有重大貢獻者",
+        "B": "對公共安全、社會福利或預防災害等有關建築事項襄助辦理，成績卓著者",
+        "C": "對公共交通研究有卓越表現者",
+        "D": "對協助推行建築實務著有成績者"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "建築師法",
+      "statutes": [
+        "建築師法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.817,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 10.0,
+      "rag_retrieved": [
+        "D0070109:103",
+        "D0070109:34",
+        "D0070114:3-2",
+        "D0070109:2"
+      ]
+    },
+    {
+      "id": "2024-113_113190_801_01-q26-14461",
+      "year": "2024",
+      "q_no": "26",
+      "source_papers": "113_113190_801_01",
+      "question": "依建築技術規則建築設計施工編用語定義之規定，有關於建築物屋面上設置附屬建築物及雜項工作物與該建築物高度計算之關係，下列敘述何者錯誤？",
+      "options": {
+        "A": "於屋面上設置樓電梯間，其設計之高度及面積，與該建築物之高度計算有關",
+        "B": "於屋面上設置管道間，其設計之高度及面積，與該建築物之高度計算有關",
+        "C": "於屋面上設置雨水貯留利用設備，其設計之高度及面積，均與建築物之高度計算無關",
+        "D": "於屋面上設置再生能源節能設施，其設計之高度及面積，均與建築物之高度計算無關"
+      },
+      "answer": "B",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則建築設計施工編"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.638,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 10.98,
+      "rag_retrieved": [
+        "D0070115:1",
+        "D0070115:164",
+        "D0070115:286",
+        "D0120029:29"
+      ]
+    },
+    {
+      "id": "2024-113_113190_801_01-q32-14467",
+      "year": "2024",
+      "q_no": "32",
+      "source_papers": "113_113190_801_01",
+      "question": "依建築技術規則規定，政府機關及公私團體辦公廳，總樓地板面積至少超過多少平方公尺屬特定建築物？",
+      "options": {
+        "A": "300",
+        "B": "500",
+        "C": "1000",
+        "D": "3000"
+      },
+      "answer": "C",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.354,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 12.635,
+      "rag_retrieved": [
+        "D0070115:117",
+        "D0070115:89",
+        "D0070115:106",
+        "D0120029:155"
+      ]
+    },
+    {
+      "id": "2024-113_113190_801_01-q68-14502",
+      "year": "2024",
+      "q_no": "68",
+      "source_papers": "113_113190_801_01",
+      "question": "有關無障礙昇降機機門設有可自動停止並重新開啟的裝置，下列敘述何者正確？",
+      "options": {
+        "A": "該裝置是讓門遇到物體或人阻礙時的安全設計",
+        "B": "該裝置主要是方便搬運大型物件的安全設計",
+        "C": "昇降機開門時，昇降機門應維持完全開啟狀態至少3秒鐘",
+        "D": "昇降機出入口處之地板面，應與靜止時之機廂地板面保持不得大於5公分之高低差"
+      },
+      "answer": "A",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.216,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 16.591,
+      "rag_retrieved": [
+        "D0070117:109",
+        "D0070117:129",
+        "D0070115:107",
+        "D0070115:149"
+      ]
+    },
+    {
+      "id": "2024-113_113190_801_01-q72-14506",
+      "year": "2024",
+      "q_no": "72",
+      "source_papers": "113_113190_801_01",
+      "question": "依建築物無障礙設施設計規範之無障礙客房規定，下列敘述何者錯誤？",
+      "options": {
+        "A": "無障礙客房內應設置衛浴設備，衛浴設備至少應包括馬桶、洗面盆及浴缸或淋浴間等",
+        "B": "衛浴設備空間應設置直徑135公分以上之迴轉空間",
+        "C": "衛浴設備之迴轉空間邊緣30公分範圍內如符合膝蓋淨容納空間規定者，得納入迴轉空間計算",
+        "D": "求助鈴應連接至服務台或類似空間，若無服務台，應連接至該客房外部之警示燈或聲響"
+      },
+      "answer": "C",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 2.498,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 11.468,
+      "rag_retrieved": [
+        "D0070115:167-7",
+        "D0070115:167-1",
+        "D0070115:167",
+        "D0070115:167-3"
+      ]
+    },
+    {
+      "id": "2025-114_114180_801_01-q24-15666",
+      "year": "2025",
+      "q_no": "24",
+      "source_papers": "114_114180_801_01",
+      "question": "依建築技術規則有關排煙設備構造之規定，下列敘述何者錯誤？",
+      "options": {
+        "A": "防煙壁每一區劃面積得為1500平方公尺",
+        "B": "區劃範圍任一部分至排煙口水平距離不得超過45公尺",
+        "C": "排煙口之開口面積不得小於防煙區劃部分樓地板面積之2%",
+        "D": "排煙口可以開設在天花板"
+      },
+      "answer": "A",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "D",
+      "closed_raw": "D",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.693,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 17.153,
+      "rag_retrieved": [
+        "D0070115:101",
+        "D0070115:97",
+        "D0120029:29",
+        "D0070115:102"
+      ]
+    },
+    {
+      "id": "2025-114_114180_801_01-q38-15679",
+      "year": "2025",
+      "q_no": "38",
+      "source_papers": "114_114180_801_01",
+      "question": "依建築技術規則規定，有關建築耐風設計，除依建築物耐風設計規範及解說規定外，下列敘述何者錯誤？",
+      "options": {
+        "A": "各種地況下，風速呈現隨距地面高度增加而遞增之垂直分布",
+        "B": "任一地點之基本設計風速，係假設該地點之地況為平坦開闊之地面，離地面5公尺高，相對於50年回歸期之10分鐘平均風速",
+        "C": "一般建築物之設計風速，其回歸期為50年，其他各類建築物應依其重要性，對應合宜之回歸期，訂定用途係數",
+        "D": "對風較敏感之柔性建築物，其陣風反應因子應考慮建築物之動力特性"
+      },
+      "answer": "B",
+      "coverage": "in_corpus",
+      "subtopic": "建築技術規則",
+      "statutes": [
+        "建築技術規則"
+      ],
+      "closed_prediction": "A",
+      "closed_raw": "A",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.847,
+      "rag_prediction": "A",
+      "rag_raw": "A",
+      "rag_error": null,
+      "rag_correct": false,
+      "rag_seconds": 15.161,
+      "rag_retrieved": [
+        "D0070116:32",
+        "D0070116:38",
+        "D0070114:3",
+        "D0070116:42"
+      ]
+    },
+    {
+      "id": "2025-114_114180_801_01-q64-15705",
+      "year": "2025",
+      "q_no": "64",
+      "source_papers": "114_114180_801_01",
+      "question": "依營造業法相關法規規定，有關營造業承攬之敘述，下列何者錯誤？",
+      "options": {
+        "A": "營造業聯合承攬工程時，其承攬金額按契約之各營造業聯合承攬協議書所載出資比例分別計算",
+        "B": "營造業承攬工程契約約定之工作項目非屬營造業營業範圍者，由定作人出具金額證明，仍應全數計入承攬總額",
+        "C": "甲等綜合營造業承攬造價限額為其資本額之10倍",
+        "D": "乙等綜合營造業承攬造價限額為新臺幣9000萬元"
+      },
+      "answer": "B",
+      "coverage": "outside",
+      "subtopic": "營造業法",
+      "statutes": [
+        "營造業法"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 2.674,
+      "rag_prediction": "B",
+      "rag_raw": "B",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 10.677,
+      "rag_retrieved": [
+        "D0070109:15",
+        "D0070109:60",
+        "D0070109:85",
+        "D0070117:77"
+      ]
+    },
+    {
+      "id": "2025-114_114180_801_01-q73-15714",
+      "year": "2025",
+      "q_no": "73",
+      "source_papers": "114_114180_801_01",
+      "question": "依建築物無障礙設施設計規範規定，機車停車位之出入口寬度及通達無障礙機車停車位之車道寬度至少均不得小於多少公分？",
+      "options": {
+        "A": "120",
+        "B": "150",
+        "C": "180",
+        "D": "210"
+      },
+      "answer": "C",
+      "coverage": "unspecified",
+      "subtopic": "未指名法規",
+      "statutes": [],
+      "closed_prediction": "B",
+      "closed_raw": "B",
+      "closed_error": null,
+      "closed_correct": false,
+      "closed_seconds": 1.45,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 15.035,
+      "rag_retrieved": [
+        "D0070115:60",
+        "D0070115:90-1",
+        "D0070115:157",
+        "D0070115:167-6"
+      ]
+    },
+    {
+      "id": "2025-114_114180_801_01-q78-15719",
+      "year": "2025",
+      "q_no": "78",
+      "source_papers": "114_114180_801_01",
+      "question": "依都市危險及老舊建築物加速重建條例規定，如某基地符合本條例之合法建築物基地面積為1200平方公尺，並合併鄰接之土地面積1500平方公尺辦理重建，其適用本條例建築容積獎勵規定之土地面積至多不得超過多少平方公尺？",
+      "options": {
+        "A": "1200",
+        "B": "1500",
+        "C": "2200",
+        "D": "2700"
+      },
+      "answer": "C",
+      "coverage": "outside",
+      "subtopic": "都市危險及老舊建築物加速重建條例",
+      "statutes": [
+        "都市危險及老舊建築物加速重建條例",
+        "某基地符合本條例"
+      ],
+      "closed_prediction": "C",
+      "closed_raw": "C",
+      "closed_error": null,
+      "closed_correct": true,
+      "closed_seconds": 1.773,
+      "rag_prediction": "C",
+      "rag_raw": "C",
+      "rag_error": null,
+      "rag_correct": true,
+      "rag_seconds": 16.006,
+      "rag_retrieved": [
+        "D0070115:164-1",
+        "D0070115:162",
+        "D0070115:4-3",
+        "D0070116:65"
+      ]
+    }
+  ],
+  "population_n": 1089,
+  "sample_n": 80,
+  "sampled": true,
+  "sample_ids": [
+    "2012-101_101180_801_01-q60-666",
+    "2012-101_101180_801_01-q74-680",
+    "2013-102_102180_801_01-q19-1901",
+    "2013-102_102180_801_01-q2-1886",
+    "2013-102_102180_801_01-q64-1946",
+    "2014-103_103170_801_01-q21-2986",
+    "2014-103_103170_801_01-q45-3010",
+    "2014-103_103170_801_01-q57-3022",
+    "2014-103_103170_801_01-q58-3023",
+    "2014-103_103170_801_01-q63-3028",
+    "2014-103_103170_801_01-q7-2972",
+    "2015-104_104170_801_01-q17-3888",
+    "2015-104_104170_801_01-q18-3889",
+    "2015-104_104170_801_01-q36-3904",
+    "2015-104_104170_801_01-q62-3930",
+    "2015-104_104170_801_01-q65-3933",
+    "2015-104_104170_801_01-q7-3878",
+    "2015-104_104170_801_01-q80-3947",
+    "2015-104_104170_801_01-q9-3880",
+    "2016-105_105170_801_01-q15-4788",
+    "2016-105_105170_801_01-q32-4805",
+    "2016-105_105170_801_01-q34-4807",
+    "2016-105_105170_801_01-q48-4821",
+    "2016-105_105170_801_01-q54-4827",
+    "2016-105_105170_801_01-q58-4831",
+    "2016-105_105170_801_01-q61-4833",
+    "2016-105_105170_801_01-q66-4838",
+    "2016-105_105170_801_01-q69-4841",
+    "2017-106_106180_801_01-q14-5840",
+    "2017-106_106180_801_01-q18-5844",
+    "2017-106_106180_801_01-q36-5861",
+    "2017-106_106180_801_01-q50-5875",
+    "2017-106_106180_801_01-q52-5877",
+    "2018-107_107180_801_01-q10-6815",
+    "2018-107_107180_801_01-q16-6821",
+    "2018-107_107180_801_01-q18-6823",
+    "2018-107_107180_801_01-q2-6807",
+    "2018-107_107180_801_01-q27-6832",
+    "2018-107_107180_801_01-q41-6846",
+    "2018-107_107180_801_01-q50-6855",
+    "2018-107_107180_801_01-q58-6861",
+    "2018-107_107180_801_01-q60-6863",
+    "2018-107_107180_801_01-q64-6867",
+    "2019-108_108180_801_01-q14-8022",
+    "2019-108_108180_801_01-q46-8053",
+    "2019-108_108180_801_01-q6-8014",
+    "2020-109_109180_801_01-q12-9327",
+    "2020-109_109180_801_01-q23-9338",
+    "2020-109_109180_801_01-q28-9343",
+    "2020-109_109180_801_01-q46-9360",
+    "2020-109_109180_801_01-q47-9361",
+    "2020-109_109180_801_01-q48-9362",
+    "2020-109_109180_801_01-q57-9371",
+    "2020-109_109180_801_01-q60-9374",
+    "2020-109_109180_801_01-q66-9380",
+    "2020-109_109180_801_01-q7-9323",
+    "2021-110_110180_801_01-q4-10626",
+    "2021-110_110180_801_01-q53-10675",
+    "2021-110_110180_801_01-q76-10698",
+    "2022-111_111180_801_01-q36-11912",
+    "2022-111_111180_801_01-q40-11916",
+    "2022-111_111180_801_01-q46-11922",
+    "2022-111_111180_801_01-q51-11927",
+    "2022-111_111180_801_01-q72-11947",
+    "2023-112_112190_801_01-q16-13197",
+    "2023-112_112190_801_01-q50-13230",
+    "2023-112_112190_801_01-q56-13236",
+    "2023-112_112190_801_01-q72-13252",
+    "2023-112_112190_801_01-q76-13256",
+    "2023-112_112190_801_01-q79-13259",
+    "2024-113_113190_801_01-q21-14456",
+    "2024-113_113190_801_01-q26-14461",
+    "2024-113_113190_801_01-q32-14467",
+    "2024-113_113190_801_01-q68-14502",
+    "2024-113_113190_801_01-q72-14506",
+    "2025-114_114180_801_01-q24-15666",
+    "2025-114_114180_801_01-q38-15679",
+    "2025-114_114180_801_01-q64-15705",
+    "2025-114_114180_801_01-q73-15714",
+    "2025-114_114180_801_01-q78-15719"
+  ],
+  "dataset": {
+    "dataset": "lianghsun/tw-legal-benchmark-v2",
+    "url": "https://huggingface.co/datasets/lianghsun/tw-legal-benchmark-v2/resolve/main/benchmark.csv",
+    "sha256": "bc56566833c1f6d9c9d6e54a120030507a3919dbe020125852052dcd017bfffe",
+    "card_construction_n": 1090,
+    "extracted_n": 1089,
+    "filter": "subject == 'construction'",
+    "subject_zh": [
+      "營建法規"
+    ]
+  },
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "cpu_count": 4,
+    "mem_total_gb": 15.63,
+    "gpu": null
+  },
+  "model_info": {
+    "model": "qwen2.5:7b-instruct",
+    "family": "qwen2",
+    "parameter_size": "7.6B",
+    "quantization": "Q4_K_M",
+    "format": "gguf",
+    "digest": null
+  }
+}

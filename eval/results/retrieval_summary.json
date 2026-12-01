@@ -1,0 +1,32 @@
+{
+  "n": 15,
+  "top_k": 10,
+  "embed_model": "intfloat/multilingual-e5-small",
+  "rerank_model": "BAAI/bge-reranker-v2-m3",
+  "summary": {
+    "bm25": {
+      "recall@1": 0.2856,
+      "recall@5": 0.6011,
+      "recall@10": 0.7978,
+      "mrr": 0.6633
+    },
+    "dense": {
+      "recall@1": 0.4022,
+      "recall@5": 0.7289,
+      "recall@10": 0.8678,
+      "mrr": 0.7256
+    },
+    "hybrid": {
+      "recall@1": 0.3856,
+      "recall@5": 0.8511,
+      "recall@10": 0.8644,
+      "mrr": 0.7556
+    },
+    "hybrid_rerank": {
+      "recall@1": 0.5189,
+      "recall@5": 0.6822,
+      "recall@10": 0.7978,
+      "mrr": 0.8317
+    }
+  }
+}

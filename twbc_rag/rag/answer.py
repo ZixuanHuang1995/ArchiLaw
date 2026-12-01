@@ -38,7 +38,14 @@ DISCLAIMER = "這不是法律意見。條文以全國法規資料庫公布的版
 RETRIEVAL_NOTE = "未設定語言模型金鑰，以下只顯示檢索到的條文，不是生成答案，也不是法律意見。"
 
 
-def answer_question(question: str, *, mode: str = "hybrid", top_k: int = 5) -> dict:
+def answer_question(
+    question: str,
+    *,
+    mode: str = "hybrid",
+    top_k: int = 5,
+    max_tokens: int = 1200,
+    clause_chars: int = 1800,
+) -> dict:
     started = time.perf_counter()
     result = get_engine().search(question, mode=mode, top_k=top_k)
     if result.hits and not _evidence_covers_question(question, result):
@@ -61,7 +68,9 @@ def answer_question(question: str, *, mode: str = "hybrid", top_k: int = 5) -> d
         answer = RETRIEVAL_NOTE
     else:
         try:
-            raw = generate_answer(question, evidence)
+            raw = generate_answer(
+                question, evidence, max_tokens=max_tokens, clause_chars=clause_chars
+            )
         except Exception as exc:
             answer = f"{RETRIEVAL_NOTE}\n（語言模型呼叫失敗：{exc}）"
             retrieval_only = True

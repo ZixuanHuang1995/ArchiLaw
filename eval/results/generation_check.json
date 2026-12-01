@@ -1,0 +1,655 @@
+{
+  "n": 15,
+  "mode": "hybrid",
+  "top_k": 4,
+  "max_tokens": 320,
+  "clause_chars": 500,
+  "refused": 7,
+  "answered": 8,
+  "retrieval_only": 0,
+  "with_kept_citation": 8,
+  "any_gold_cited": 6,
+  "mean_citation_precision_when_cited": 0.6875,
+  "mean_citation_recall": 0.2733,
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "請問建築技術規則中，對於「建築基地面積」的定義是什麼？",
+      "gold": [
+        "D0070115:1"
+      ],
+      "refused": false,
+      "retrieval_only": false,
+      "answer": "建築基地面積：建築基地（以下簡稱基地）之水平投影面積【建築技術規則建築設計施工編 第 1 條】。",
+      "citations": [
+        "建築技術規則建築設計施工編 第 1 條"
+      ],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:230",
+        "D0070115:1",
+        "D0070115:267",
+        "D0070115:4-3"
+      ],
+      "cited_chunk_ids": [
+        "D0070115:1"
+      ],
+      "cited_gold": [
+        "D0070115:1"
+      ],
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "seconds": 50.832,
+      "timings_ms": {
+        "lookup": 0.0,
+        "bm25": 7.3,
+        "dense": 34.5,
+        "fusion": 0.0,
+        "generate": 50831.9,
+        "total": 50831.9
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "根據規定，無窗戶居室的定義中，有效採光面積未達該居室樓地板面積的百分之多少？",
+      "gold": [
+        "D0070115:1"
+      ],
+      "refused": true,
+      "retrieval_only": false,
+      "answer": "無法依目前檢索到的條文回答這個問題。",
+      "citations": [],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:1",
+        "D0120029:24",
+        "D0070115:41",
+        "D0070115:43"
+      ],
+      "cited_chunk_ids": [],
+      "cited_gold": [],
+      "citation_precision": null,
+      "citation_recall": 0.0,
+      "seconds": 28.793,
+      "timings_ms": {
+        "lookup": 0.3,
+        "bm25": 19.8,
+        "dense": 141.6,
+        "fusion": 0.0,
+        "generate": 28792.6,
+        "total": 28792.6
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "非防火構造建築物，其外牆為木造者，與相鄰基地境界線之距離應為多少公尺以上？",
+      "gold": [
+        "D0070115:110-1",
+        "D0070115:84-1"
+      ],
+      "refused": true,
+      "retrieval_only": false,
+      "answer": "無法依目前檢索到的條文回答這個問題。",
+      "citations": [],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:110-1",
+        "D0070115:39-1",
+        "D0070115:84-1",
+        "D0070115:84"
+      ],
+      "cited_chunk_ids": [],
+      "cited_gold": [],
+      "citation_precision": null,
+      "citation_recall": 0.0,
+      "seconds": 23.664,
+      "timings_ms": {
+        "lookup": 0.1,
+        "bm25": 16.5,
+        "dense": 159.6,
+        "fusion": 0.0,
+        "generate": 23664.2,
+        "total": 23664.2
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "防火構造建築物內之特別安全梯，其樓梯間之牆壁應具有幾小時以上的防火時效？",
+      "gold": [
+        "D0070115:97"
+      ],
+      "refused": false,
+      "retrieval_only": false,
+      "answer": "特別安全梯之樓梯間之牆壁應具有至少一小时以上之防火時效【建築技術規則建築設計施工編 第 241 條第1項】。",
+      "citations": [
+        "建築技術規則建築設計施工編 第 241 條第1項"
+      ],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:241",
+        "D0070115:97",
+        "D0070115:203",
+        "D0070115:79-2"
+      ],
+      "cited_chunk_ids": [
+        "D0070115:241"
+      ],
+      "cited_gold": [],
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "seconds": 36.491,
+      "timings_ms": {
+        "lookup": 0.2,
+        "bm25": 14.1,
+        "dense": 137.5,
+        "fusion": 0.0,
+        "generate": 36490.6,
+        "total": 36490.6
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "停車空間單車道寬度至少應為多少公尺？雙車道寬度至少應為多少公尺？",
+      "gold": [
+        "D0070115:61"
+      ],
+      "refused": false,
+      "retrieval_only": false,
+      "answer": "單車道寬度應為三點五公尺以上【建築技術規則建築設計施工編 第 61 條】；雙車道寬度應為五點五公尺以上【建築技術規則建築設計施工編 第 61 條】。",
+      "citations": [
+        "建築技術規則建築設計施工編 第 61 條"
+      ],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:61",
+        "D0070115:60",
+        "D0070115:121",
+        "D0070115:15"
+      ],
+      "cited_chunk_ids": [
+        "D0070115:61"
+      ],
+      "cited_gold": [
+        "D0070115:61"
+      ],
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "seconds": 48.126,
+      "timings_ms": {
+        "lookup": 0.1,
+        "bm25": 12.8,
+        "dense": 166.0,
+        "fusion": 0.0,
+        "generate": 48125.4,
+        "total": 48125.4
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "某建商想在基地內設置一條「私設通路」，該私設通路是否計入法定空地？如果該通路與道路交叉，是否需要截角？",
+      "gold": [
+        "D0070115:1",
+        "D0070115:2-1"
+      ],
+      "refused": false,
+      "retrieval_only": false,
+      "answer": "私設通路長度自建築線起算未超過三十五公尺部分，得計入法定空地面積【建築技術規則建築設計施工編 第 2-1 條】。\n\n無法依目前檢索到的條文回答這個問題：關於私設通路與道路交叉是否需要截角的部分，檢索條文未提供相關規定。",
+      "citations": [
+        "建築技術規則建築設計施工編 第 2-1 條"
+      ],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:118",
+        "D0070115:2-1",
+        "D0070115:1",
+        "D0070115:2"
+      ],
+      "cited_chunk_ids": [
+        "D0070115:2-1"
+      ],
+      "cited_gold": [
+        "D0070115:2-1"
+      ],
+      "citation_precision": 1.0,
+      "citation_recall": 0.5,
+      "seconds": 44.53,
+      "timings_ms": {
+        "lookup": 0.2,
+        "bm25": 14.1,
+        "dense": 148.3,
+        "fusion": 0.0,
+        "generate": 44529.4,
+        "total": 44529.4
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q7",
+      "question": "一棟 15 層樓的集合住宅，其內部設置的昇降機，是否必須包含「緊急用昇降機」？如果是，該機間的構造有何特殊防火與排煙要求？",
+      "gold": [
+        "D0070115:107",
+        "D0070115:55"
+      ],
+      "refused": false,
+      "retrieval_only": false,
+      "answer": "是的，一棟15層樓的集合住宅，其內部設置的昇降機，必須包含「緊急用昇降機」。根據【建築技術規則建築設計施工編 第 106 條】，建築物高度超過十層樓以上部分之最大一層樓地板面積，在一、五○○平方公尺以下者，至少應設置一座緊急用昇降機。\n\n緊急用昇降機的機間構造特殊防火與排煙要求如下：\n1. 根據【建築技術規則建築設計施工編 第 107 條】，機間四周應為具有一小時以上防火時效之牆壁及樓板，其天花板及牆裝修，應使用耐燃一級材料。\n2. 同條文第 1/1/4 條，緊急用昇降機應設置排煙設備。\n3. 同條文第 1/1/5 條，緊急用昇降機應有緊急電源之照明設備並設置消防栓、出水口、緊急電源插座等消防設備。",
+      "citations": [
+        "建築技術規則建築設計施工編 第 106 條",
+        "建築技術規則建築設計施工編 第 107 條"
+      ],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0120029:189",
+        "D0070115:106",
+        "D0070115:107",
+        "D0070115:55"
+      ],
+      "cited_chunk_ids": [
+        "D0070115:106",
+        "D0070115:107"
+      ],
+      "cited_gold": [
+        "D0070115:107"
+      ],
+      "citation_precision": 0.5,
+      "citation_recall": 0.5,
+      "seconds": 84.769,
+      "timings_ms": {
+        "lookup": 0.1,
+        "bm25": 21.4,
+        "dense": 154.6,
+        "fusion": 0.0,
+        "generate": 84768.6,
+        "total": 84768.6
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q8",
+      "question": "建築物的「避難層」通常是指具有出入口通達地面或道路之樓層，但如果該建築物設有地下室（例如作為商場），該地下室直通樓梯的總寬度是否有特殊規定？",
+      "gold": [
+        "D0070115:1",
+        "D0070115:91"
+      ],
+      "refused": true,
+      "retrieval_only": false,
+      "answer": "無法依目前檢索到的條文回答這個問題。",
+      "citations": [],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:1",
+        "D0070115:127",
+        "D0070115:90",
+        "D0070115:91"
+      ],
+      "cited_chunk_ids": [],
+      "cited_gold": [],
+      "citation_precision": null,
+      "citation_recall": 0.0,
+      "seconds": 26.988,
+      "timings_ms": {
+        "lookup": 0.2,
+        "bm25": 22.7,
+        "dense": 156.0,
+        "fusion": 0.0,
+        "generate": 26987.5,
+        "total": 26987.5
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q9",
+      "question": "某一般辦公大樓（非高層建築物）屋頂設有水塔、樓梯間與突出屋面的管道間。這些突出物的投影面積總和最多不能超過建築面積的百分之幾？",
+      "gold": [
+        "D0070115:1"
+      ],
+      "refused": true,
+      "retrieval_only": false,
+      "answer": "無法依目前檢索到的條文回答這個問題。",
+      "citations": [],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:1",
+        "D0070115:162",
+        "D0070115:55",
+        "D0070115:79"
+      ],
+      "cited_chunk_ids": [],
+      "cited_gold": [],
+      "citation_precision": null,
+      "citation_recall": 0.0,
+      "seconds": 27.928,
+      "timings_ms": {
+        "lookup": 0.2,
+        "bm25": 18.5,
+        "dense": 137.5,
+        "fusion": 0.0,
+        "generate": 27927.4,
+        "total": 27927.4
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "有關防火區劃的規定，當連棟式建築物進行設計時，其「分戶牆」與「防火牆」在構造材質與防火時效上的要求有何核心差異？",
+      "gold": [
+        "D0070115:1",
+        "D0070115:81",
+        "D0070115:86"
+      ],
+      "refused": true,
+      "retrieval_only": false,
+      "answer": "無法依目前檢索到的條文回答這個問題。",
+      "citations": [],
+      "dropped_citations": [
+        "法規全名 第 86 條第 1/1 項",
+        "法規全名 第 84 條第 1 條"
+      ],
+      "retrieved": [
+        "D0070115:86",
+        "D0070115:1",
+        "D0070115:84",
+        "D0070115:46-2"
+      ],
+      "cited_chunk_ids": [],
+      "cited_gold": [],
+      "citation_precision": null,
+      "citation_recall": 0.0,
+      "seconds": 80.428,
+      "timings_ms": {
+        "lookup": 0.1,
+        "bm25": 17.5,
+        "dense": 159.4,
+        "fusion": 0.0,
+        "generate": 80427.0,
+        "total": 80427.0
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q11",
+      "question": "綜觀整部《建築設計施工編》，關於「高層建築物」在防災與逃生避難上的核心設計原則是什麼？請歸納出三個主要重點。",
+      "gold": [
+        "D0070115:107",
+        "D0070115:181",
+        "D0070115:96",
+        "D0070115:97"
+      ],
+      "refused": false,
+      "retrieval_only": false,
+      "answer": "1. 高層建築物應設置防災中心，並依規定設置各種防災設備及其顯示裝置和控制裝置，且防災中心應設於特定樓層並具備一定面積及防火隔離措施【建築技術規則建築設計施工編 第 259 條】。\n2. 高層建築物應設置二座以上特別安全梯，並符合二方向避難原則，特別安全梯間之排煙室不得共用，且通達特定高度或樓層之直通樓梯應為特別安全梯【建築技術規則建築設計施工編 第 241 條】。\n3. 高層建築物之基礎設計及施工應防護鄰近建築物之安全，並需調查鄰近建築物之現況及基礎等資訊，以確保建築物之安全【建築技術規則建築構造編 第 62 條】。",
+      "citations": [
+        "建築技術規則建築設計施工編 第 259 條",
+        "建築技術規則建築設計施工編 第 241 條",
+        "建築技術規則建築構造編 第 62 條"
+      ],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:259",
+        "D0070115:241",
+        "D0070115:237",
+        "D0070116:62"
+      ],
+      "cited_chunk_ids": [
+        "D0070115:259",
+        "D0070115:241",
+        "D0070116:62"
+      ],
+      "cited_gold": [],
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "seconds": 62.353,
+      "timings_ms": {
+        "lookup": 0.3,
+        "bm25": 21.3,
+        "dense": 133.7,
+        "fusion": 0.0,
+        "generate": 62352.2,
+        "total": 62352.2
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q12",
+      "question": "法規中對於「防空避難設備」的整體規範邏輯為何？主要是依據哪些參數（如面積、樓層、用途）來決定應附建的防空避難設備標準？",
+      "gold": [
+        "D0070115:140",
+        "D0070115:141"
+      ],
+      "refused": true,
+      "retrieval_only": false,
+      "answer": "無法依目前檢索到的條文回答這個問題。",
+      "citations": [],
+      "dropped_citations": [
+        "法規全名 第 141 條第 1/1 條",
+        "法規全名 第 141 條第 1/2/4 條",
+        "法規全名 第 141 條第 1/1 條",
+        "法規全名 第 141 條第 1/2/4 條"
+      ],
+      "retrieved": [
+        "D0070115:142",
+        "D0070115:141",
+        "D0070115:89",
+        "D0070115:59"
+      ],
+      "cited_chunk_ids": [],
+      "cited_gold": [],
+      "citation_precision": null,
+      "citation_recall": 0.0,
+      "seconds": 91.249,
+      "timings_ms": {
+        "lookup": 0.2,
+        "bm25": 16.3,
+        "dense": 179.8,
+        "fusion": 0.0,
+        "generate": 91248.7,
+        "total": 91248.7
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q13",
+      "question": "請總結法規中關於「綠建築」或「節能設施」（如屋頂綠化、雨水貯留、遮陽設施等）在計算建築面積或建築物高度時的「放寬」或「免計入」規定。",
+      "gold": [
+        "D0070115:1"
+      ],
+      "refused": true,
+      "retrieval_only": false,
+      "answer": "無法依目前檢索到的條文回答這個問題。",
+      "citations": [],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:1",
+        "D0070115:318",
+        "D0070115:299",
+        "D0070115:300"
+      ],
+      "cited_chunk_ids": [],
+      "cited_gold": [],
+      "citation_precision": null,
+      "citation_recall": 0.0,
+      "seconds": 60.601,
+      "timings_ms": {
+        "lookup": 0.3,
+        "bm25": 23.3,
+        "dense": 127.6,
+        "fusion": 0.0,
+        "generate": 60599.8,
+        "total": 60599.8
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q14",
+      "question": "針對行動不便者，法規在「無障礙環境」的硬體設計上（如坡道、廁所、停車位），其主要規範架構與要求為何？",
+      "gold": [
+        "D0070115:167",
+        "D0070115:167-1",
+        "D0070115:167-3",
+        "D0070115:167-6",
+        "D0070115:185"
+      ],
+      "refused": false,
+      "retrieval_only": false,
+      "answer": "新建或增建建築物應依【建築技術規則建築設計施工編 第 167 條】設置無障礙設施，但符合下列情形之一者，不在此限：\n1/1 一、獨棟或連棟建築物，該棟自地面層至最上層均屬同一住宅單位且第二層以上僅供住宅使用。\n1/2 二、供住宅使用之公寓大廈專有及約定專用部分。\n1/3 三、除公共建築物外，建築基地面積未達一百五十平方公尺或每棟每層樓地板面積均未達一百平方公尺。\n\n建築物地面層仍應設置無障礙通路，且因建築基地地形、垂直增建、構造或使用用途特殊，設置無障礙設施確有困難，經當地主管建築機關核准者，得不適用本章一部或全部之規定【建築技術規則建築設計施工編 第 167 條】。\n\n此外，居室出入口及具無障礙設施之廁所盥洗室、浴室、客房、昇降設備、停車空間及樓梯應設有無障礙通路通達【建築技術規則建築設計施工編 第 167-1 條】。\n\n建築物依【建築技術規則建築設計施工編 第 167-3 條】規定，無障",
+      "citations": [
+        "建築技術規則建築設計施工編 第 167 條",
+        "建築技術規則建築設計施工編 第 167-1 條",
+        "建築技術規則建築設計施工編 第 167-3 條"
+      ],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:167",
+        "D0070115:167-1",
+        "D0070115:167-3",
+        "D0070115:62"
+      ],
+      "cited_chunk_ids": [
+        "D0070115:167",
+        "D0070115:167-1",
+        "D0070115:167-3"
+      ],
+      "cited_gold": [
+        "D0070115:167",
+        "D0070115:167-1",
+        "D0070115:167-3"
+      ],
+      "citation_precision": 1.0,
+      "citation_recall": 0.6,
+      "seconds": 75.5,
+      "timings_ms": {
+        "lookup": 0.3,
+        "bm25": 16.8,
+        "dense": 132.4,
+        "fusion": 0.0,
+        "generate": 75500.0,
+        "total": 75500.0
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    },
+    {
+      "id": "Q15",
+      "question": "關於「防火間隔」的設計，法規的主要考量點是什麼？請說明不同構造材質（如防火構造與非防火構造）與建築物高度，如何影響防火間隔的留設標準。",
+      "gold": [
+        "D0070115:110",
+        "D0070115:110-1",
+        "D0070115:229",
+        "D0070115:84-1"
+      ],
+      "refused": false,
+      "retrieval_only": false,
+      "answer": "非防火構造建築物，除基地鄰接寬度六公尺以上道路或深度六公尺以上之永久性空地側外，建築物應自基地境界線（後側及兩側）退縮留設淨寬一．五公尺以上之防火間隔【建築技術規則建築設計施工編 第 110-1 條】。防火構造建築物，除基地鄰接寬度六公尺以上之道路或深度六公尺以上之永久性空地側外，依左列規定：一、建築物自基地境界線退縮留設之防火間隔未達一．五公尺範圍內之外牆部分，應具有一小時以上防火時效，其牆上之開口應裝設具同等以上防火時效之防火門或固定式防火窗等防火設備【建築技術規則建築設計施工編 第 110 條】。不同構造材質與建築物高度，會影響防火間隔的留設標準。非防火構造建築物需留設較寬的防火間隔，而防火構造建築物則需考慮外牆的防火時效及牆上開口的防火設備【建築技術規則建築設計施工編 第 110 條】。",
+      "citations": [
+        "建築技術規則建築設計施工編 第 110-1 條",
+        "建築技術規則建築設計施工編 第 110 條"
+      ],
+      "dropped_citations": [],
+      "retrieved": [
+        "D0070115:110-1",
+        "D0070115:110",
+        "D0070116:33",
+        "D0120029:159"
+      ],
+      "cited_chunk_ids": [
+        "D0070115:110-1",
+        "D0070115:110"
+      ],
+      "cited_gold": [
+        "D0070115:110",
+        "D0070115:110-1"
+      ],
+      "citation_precision": 1.0,
+      "citation_recall": 0.5,
+      "seconds": 78.736,
+      "timings_ms": {
+        "lookup": 0.3,
+        "bm25": 22.4,
+        "dense": 119.4,
+        "fusion": 0.0,
+        "generate": 78735.8,
+        "total": 78735.8
+      },
+      "rerank_warning": null,
+      "llm": {
+        "configured": true,
+        "provider": "ollama",
+        "model": "qwen2.5:7b-instruct"
+      }
+    }
+  ]
+}

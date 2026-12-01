@@ -200,9 +200,19 @@ The first API start loads `intfloat/multilingual-e5-small` and, if the Qdrant co
 Without `ANTHROPIC_API_KEY` or `OPENAI_API_KEY` / `OPENAI_BASE_URL`, `/query` stays in retrieval-only mode and still returns ranked evidence. Generation, when a key is set, asks for citations shaped like 【建築技術規則建築設計施工編 第55條第1項】 and drops any citation that is not in the retrieved articles. If the evidence does not contain the question's content words, the API refuses.
 
 ```bash
-# local Ollama
+# local Ollama (preferred)
+LLM_PROVIDER=ollama OLLAMA_BASE_URL=http://host.docker.internal:11434 \
+  OLLAMA_MODEL=qwen2.5:7b-instruct docker compose up -d --build
+# the same server via the older OpenAI-compatible variables
 LLM_PROVIDER=ollama OPENAI_BASE_URL=http://host.docker.internal:11434/v1 \
   OPENAI_API_KEY=ollama OPENAI_MODEL=qwen2.5 docker compose up -d --build
+```
+
+`LLM_PROVIDER=ollama` talks to `OLLAMA_BASE_URL` (default `http://127.0.0.1:11434`) and `OLLAMA_MODEL` (default `qwen2.5:7b-instruct`). If `OLLAMA_BASE_URL` is unset, a legacy `OPENAI_BASE_URL` is reused and the `/v1` suffix is stripped. Ollama is an optional Compose service and does not start with a plain `docker compose up`:
+
+```bash
+docker compose --profile ollama up -d ollama
+docker compose --profile ollama exec ollama ollama pull qwen2.5:7b-instruct
 ```
 
 Dense search uses **multilingual-e5-small**, not BGE-M3. This machine has 4 CPUs and roughly 5–8 GB free. BGE-M3 is about 2.3 GB of weights; stacking it with `bge-reranker-v2-m3` does not leave room for Postgres, Qdrant, and the API. E5-small is 384-dimensional and uses the required `query:` / `passage:` prefixes. The reranker is implemented as mode `hybrid_rerank` and was **not** scored: the extra model was not loaded in this eval.
@@ -230,6 +240,8 @@ Fifteen questions from [YuJunWang/taiwan-building-code-rag-benchmark](https://gi
 | hybrid | 0.851 | 0.756 |
 
 The open summary question (Q11, high-rise principles) scored 0 on every mode: the annotated articles (96, 97, 107, 181) were not in the top 5; 第259條 was. That is reported as a miss, not relabeled.
+
+A later run with reranking, the construction multiple-choice set, and a local model is written up in `docs/eval-report.md`.
 
 ### Roadmap
 
@@ -393,8 +405,19 @@ API 第一次啟動會載入 `intfloat/multilingual-e5-small`。Qdrant 裡若已
 本機 Ollama 範例：
 
 ```bash
+# 本機 Ollama（建議）
+LLM_PROVIDER=ollama OLLAMA_BASE_URL=http://host.docker.internal:11434 \
+  OLLAMA_MODEL=qwen2.5:7b-instruct docker compose up -d --build
+# 舊的 OpenAI 相容變數仍然可用
 LLM_PROVIDER=ollama OPENAI_BASE_URL=http://host.docker.internal:11434/v1 \
   OPENAI_API_KEY=ollama OPENAI_MODEL=qwen2.5 docker compose up -d --build
+```
+
+`LLM_PROVIDER=ollama` 會打 `OLLAMA_BASE_URL`（預設 `http://127.0.0.1:11434`），模型名稱是 `OLLAMA_MODEL`（預設 `qwen2.5:7b-instruct`）。沒有設 `OLLAMA_BASE_URL` 時，會沿用舊的 `OPENAI_BASE_URL` 並去掉結尾的 `/v1`。Ollama 是 Compose 的選用服務，一般的 `docker compose up` 不會啟動它：
+
+```bash
+docker compose --profile ollama up -d ollama
+docker compose --profile ollama exec ollama ollama pull qwen2.5:7b-instruct
 ```
 
 向量模型用 **multilingual-e5-small**，不是 BGE-M3。這台機器 4 個 CPU、剩餘記憶體大約 5 到 8 GB。BGE-M3 權重約 2.3 GB，再加 `bge-reranker-v2-m3` 就放不下 Postgres、Qdrant 和 API。E5-small 是 384 維，查詢和文章分別要加 `query:`、`passage:` 前綴。`hybrid_rerank` 模式有接 reranker，但這次評測沒有載入那個模型，所以沒有 rerank 數字。
@@ -422,6 +445,8 @@ LLM_PROVIDER=ollama OPENAI_BASE_URL=http://host.docker.internal:11434/v1 \
 | hybrid | 0.851 | 0.756 |
 
 開放式的 Q11（高層建築物防災原則）三種模式都是 0：標注的第 96、97、107、181 條沒有進前 5，檢索到的是第 259 條。這個 0 照實留下，沒有改標成檢索結果。
+
+含 rerank、營建法規選擇題與本機模型的後續評測寫在 `docs/eval-report.md`。
 
 ### 後續
 
